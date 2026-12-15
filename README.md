@@ -94,6 +94,33 @@ as before. When SOE moves to `stanford_profile_helper` 11.x (jumpstart_ui as
 SDCs), these templates stop being used. At that point, add
 `replaces: 'jumpstart_ui:<name>'` to the matching component instead.
 
+## Image banner variants
+
+Banner paragraphs have a **Banner shape** option (`banner_variant_info` in
+`soe_theme.react_behaviors.yml`). Each shape keeps the image at one aspect
+ratio on every breakpoint.
+
+| Option | Class | Ratio | Responsive image style |
+|---|---|---|---|
+| Default | none | current behavior | display's `stanford_hero_block_wide` |
+| Fixed | `soe-banner--fixed` | 3:1 (1920×640) | `soe_banner_fixed`, cropped |
+| Tall | `soe-banner--tall` | 16:9 (1920×1080) | `soe_banner_tall`, cropped |
+| Whole, text left / right | `soe-banner--whole-left` / `-right` (plus `soe-banner--whole`) | 16:9 banner | `soe_banner_whole`, scaled to fit 1920×1080, not cropped |
+
+- No new display mode: `soe_theme_preprocess_ds_entity_view()` swaps the
+  responsive image style for each paragraph, but only once that style exists
+  in config.
+- Fixed and Tall: below the overlay breakpoint (lg for Fixed, md for Tall),
+  the card moves under the image. From that breakpoint up, it sits over the
+  image.
+- Whole: from md up, the uncropped image takes the banner's height (up to
+  66% of its width) and a solid panel (`$soe-banner-whole-panel`, SOE black)
+  fills the rest, holding the text. The theme sets
+  `--soe-banner-image-ratio` from the image's dimensions so the panel starts
+  where the image ends. Below md, the image shows at its own ratio with the
+  panel underneath.
+- Styles live in `components/hero/_hero.variants.scss`.
+
 ## Build
 
 ```

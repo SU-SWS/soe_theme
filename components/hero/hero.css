@@ -376,3 +376,191 @@
     position: absolute;
   }
 }
+
+.soe-banner .su-hero {
+  min-height: 0;
+}
+.soe-banner .su-hero__media {
+  min-height: 0;
+  height: auto;
+}
+.soe-banner .su-hero__media > div,
+.soe-banner .su-hero__media > article,
+.soe-banner .su-hero__media .media,
+.soe-banner .su-hero__media .image,
+.soe-banner .su-hero__media .field-media-image {
+  height: 100%;
+}
+.soe-banner .su-hero__media img,
+.soe-banner .su-hero__media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: 50% 50%;
+     object-position: 50% 50%;
+}
+
+@media (max-width: 991px) {
+  .soe-banner--fixed .su-hero {
+    display: block;
+    aspect-ratio: auto;
+  }
+  .soe-banner--fixed .su-hero__media {
+    position: relative;
+    aspect-ratio: 3 / 1;
+  }
+  .soe-banner--fixed .su-hero .su-hero__card {
+    margin: 0;
+    left: auto;
+    max-width: none;
+    width: auto;
+    padding: 2rem;
+    background: #000;
+  }
+}
+@media (min-width: 992px) {
+  .soe-banner--fixed .su-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 3 / 1;
+  }
+  .soe-banner--fixed .su-hero__media {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .soe-banner--tall .su-hero {
+    display: block;
+    aspect-ratio: auto;
+  }
+  .soe-banner--tall .su-hero__media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+  }
+  .soe-banner--tall .su-hero .su-hero__card {
+    margin: 0;
+    left: auto;
+    max-width: none;
+    width: auto;
+    padding: 2rem;
+    background: #000;
+  }
+}
+@media (min-width: 768px) {
+  .soe-banner--tall .su-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 16 / 9;
+  }
+  .soe-banner--tall .su-hero__media {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .soe-banner--whole .su-hero {
+    display: block;
+    aspect-ratio: auto;
+  }
+  .soe-banner--whole .su-hero__media {
+    position: relative;
+    aspect-ratio: 16 / 9;
+  }
+  .soe-banner--whole .su-hero .su-hero__card {
+    margin: 0;
+    left: auto;
+    max-width: none;
+    width: auto;
+    padding: 2rem;
+    background: #000;
+  }
+}
+@media (min-width: 768px) {
+  .soe-banner--whole .su-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    aspect-ratio: 16 / 9;
+  }
+  .soe-banner--whole .su-hero__media {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+}
+
+.soe-banner--whole .su-hero {
+  background-color: #000;
+}
+@media (max-width: 767px) {
+  .soe-banner--whole .su-hero__media {
+    aspect-ratio: auto;
+    background-color: #000;
+  }
+  .soe-banner--whole .su-hero__media img,
+  .soe-banner--whole .su-hero__media picture {
+    height: auto;
+  }
+}
+@media (min-width: 768px) {
+  .soe-banner--whole .su-hero {
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: flex-start;
+  }
+  .soe-banner--whole .su-hero__media {
+    position: relative;
+    flex: 0 0 auto;
+    width: auto;
+    max-width: 66%;
+    height: auto;
+    aspect-ratio: var(--soe-banner-image-ratio, auto);
+    background-color: #000;
+  }
+  .soe-banner--whole .su-hero__media img,
+  .soe-banner--whole .su-hero__media picture {
+    width: auto;
+    max-width: 100%;
+    height: 100%;
+    -o-object-fit: contain;
+       object-fit: contain;
+  }
+  .soe-banner--whole .su-hero .su-hero__card {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    justify-content: center;
+    position: static;
+    margin: 0;
+    max-width: none;
+    padding: 3rem 4rem;
+    background: #000;
+  }
+}
+
+@media (min-width: 768px) {
+  .soe-banner--whole-left .su-hero .su-hero__card {
+    order: -1;
+  }
+}

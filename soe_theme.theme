@@ -18,6 +18,8 @@ use Drupal\Core\Menu\MenuTreeParameters;
 use Drupal\Core\Render\Element;
 use Drupal\Core\Url;
 use Drupal\layout_builder\Plugin\SectionStorage\DefaultsSectionStorage;
+use Drupal\media\MediaInterface;
+use Drupal\paragraphs\ParagraphInterface;
 
 /**
  * Implements hook_library_info_alter().
@@ -92,6 +94,114 @@ function soe_theme_preprocess_ds_entity_view(&$variables) {
   ) {
     $variables['attributes']['class'][] = $banner_style;
   }
+
+  // SOE image banner variants (soe_theme.react_behaviors.yml).
+  if ($entity instanceof ParagraphInterface && $entity->bundle() == 'stanford_banner') {
+    _soe_theme_banner_variant($variables, $entity);
+  }
+}
+
+/**
+ * Image banner variants, keyed by class, with their responsive image style.
+ *
+ * Each variant keeps one aspect ratio at every breakpoint (see
+ * components/hero/_hero.variants.scss). The banner display has a single image
+ * style, so the theme swaps in the variant's responsive image style per
+ * paragraph. The style is only swapped once it exists in config; until then
+ * the display's own style (stanford_hero_block_wide) is used.
+ */
+function _soe_theme_banner_variants(): array {
+  return [
+    // 3:1, 1920x640, cropped.
+    'soe-banner--fixed' => 'soe_banner_fixed',
+    // 16:9, 1920x1080, cropped.
+    'soe-banner--tall' => 'soe_banner_tall',
+    // Whole image, scaled (not cropped) to fit 1920x1080, beside a solid
+    // panel that holds the text. Left/right is the side the text is on.
+    'soe-banner--whole-left' => 'soe_banner_whole',
+    'soe-banner--whole-right' => 'soe_banner_whole',
+  ];
+}
+
+/**
+ * Apply the selected banner variant to a stanford_banner DS wrapper.
+ *
+ * @param array $variables
+ *   ds_entity_view preprocess variables.
+ * @param \Drupal\paragraphs\ParagraphInterface $paragraph
+ *   The banner paragraph.
+ */
+function _soe_theme_banner_variant(array &$variables, ParagraphInterface $paragraph): void {
+  $variant = $paragraph->getBehaviorSetting('react_paragraphs:banner_variant_info', 'banner_variant');
+  $variants = _soe_theme_banner_variants();
+  if (
+    !isset($variants[$variant]) ||
+    !$paragraph->hasField('su_banner_image') ||
+    $paragraph->get('su_banner_image')->isEmpty()
+  ) {
+    // No variant, or no image to keep a ratio for: default banner.
+    return;
+  }
+
+  $variables['attributes']['class'][] = 'soe-banner';
+  $variables['attributes']['class'][] = $variant;
+  if (str_starts_with($variant, 'soe-banner--whole-')) {
+    $variables['attributes']['class'][] = 'soe-banner--whole';
+    // The image column is sized from the image's own ratio, so the panel
+    // starts right where the image ends.
+    if ($ratio = _soe_theme_banner_image_ratio($paragraph)) {
+      $variables['attributes']['style'][] = '--soe-banner-image-ratio: ' . $ratio . ';';
+    }
+  }
+
+  $cache = CacheableMetadata::createFromRenderArray($variables);
+  /** @var \Drupal\responsive_image\ResponsiveImageStyleInterface|null $responsive_style */
+  $responsive_style = \Drupal::entityTypeManager()
+    ->getStorage('responsive_image_style')
+    ->load($variants[$variant]);
+  if ($responsive_style) {
+    $cache->addCacheableDependency($responsive_style);
+    _soe_theme_set_media_image_style($variables['content'], 'su_banner_image', $responsive_style->id());
+  }
+
+  $cache->applyTo($variables);
+}
+
+/**
+ * Set the responsive image style of a stanford_media image field.
+ *
+ * Walks the DS render array to find the field wherever the layout put it, and
+ * changes the style before stanford_media's pre-render builds the image.
+ *
+ * @param array $element
+ *   Render array to search.
+ * @param string $field_name
+ *   Media field name.
+ * @param string $style_id
+ *   Responsive image style ID.
+ * @param int $depth
+ *   Recursion depth.
+ */
+function _soe_theme_set_media_image_style(array &$element, string $field_name, string $style_id, int $depth = 0): void {
+  if ($depth > 6) {
+    return;
+  }
+  foreach ($element as $key => &$child) {
+    if (!is_array($child) || (is_string($key) && str_starts_with($key, '#') && $key != '#fields')) {
+      continue;
+    }
+    if ($key === $field_name) {
+      foreach ($child as $delta => &$item) {
+        if (is_array($item) && isset($item['#stanford_media_image_style'])) {
+          $item['#stanford_media_image_style'] = $style_id;
+        }
+      }
+      unset($item);
+      continue;
+    }
+    _soe_theme_set_media_image_style($child, $field_name, $style_id, $depth + 1);
+  }
+  unset($child);
 }
 
 
@@ -802,3 +912,25 @@ function soe_theme_preprocess_pattern_localfooter(&$variables) {
     ];
   }
 }
+
+/**
+ * Aspect ratio of a banner's source image, as "width / height".
+ *
+ * @param \Drupal\paragraphs\ParagraphInterface $paragraph
+ *   The banner paragraph.
+ *
+ * @return string|null
+ *   The ratio, or NULL when the image dimensions are unknown.
+ */
+function _soe_theme_banner_image_ratio(ParagraphInterface $paragraph): ?string {
+  $media = $paragraph->get('su_banner_image')->entity;
+  if (!$media instanceof MediaInterface) {
+    return NULL;
+  }
+  $source_field = $media->getSource()->getConfiguration()['source_field'] ?? NULL;
+  $image = $source_field && $media->hasField($source_field) ? $media->get($source_field)->first() : NULL;
+  $width = (int) ($image?->width ?? 0);
+  $height = (int) ($image?->height ?? 0);
+  return $width && $height ? "$width / $height" : NULL;
+}
+
