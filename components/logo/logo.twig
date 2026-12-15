@@ -1,0 +1,12 @@
+{#
+/**
+ * @file
+ * Stanford logo.
+ *
+ * Markup matches Decanter's logo component.
+ */
+#}
+<a{{ attributes.addClass('su-logo', modifier_class).setAttribute('id', 'su-logo').setAttribute('aria-hidden', 'true').setAttribute('tabindex', '-1').setAttribute('href', href|default('https://www.stanford.edu')) }}>
+  {{- logo_text|default('Stanford<br>University')|raw -}}
+  <span class="su-global-footer__link-a11y"> {{ '(link is external)'|t }}</span>
+</a>

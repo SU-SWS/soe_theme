@@ -1,0 +1,39 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Masthead
+status: stable
+group: Global
+description: >
+  Site header: skip links, brand bar, help region, and the header (branding),
+  search and menu regions. Its JavaScript pins the editor local-tasks tabs
+  while scrolling.
+props:
+  type: object
+  properties:
+    brand_bar_variant:
+      type: string
+      title: Brand bar variant class
+      description: Passed to the brand bar, e.g. su-brand-bar--dark. Leave empty to hide nothing and use the default.
+    show_brand_bar:
+      type: boolean
+      title: Show brand bar
+      default: true
+    minimal:
+      type: boolean
+      title: Minimal
+      description: Only the header region, no skip links, brand bar, search or menu (user login page).
+      default: false
+slots:
+  help:
+    title: Help region
+  header:
+    title: Header region
+    description: Usually the site branding (lockup) block.
+  search:
+    title: Search region
+  menu:
+    title: Menu region
+    description: Usually the main navigation block.
+libraryOverrides:
+  css:
+    theme:
+      masthead.css: {}

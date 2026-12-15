@@ -1,0 +1,13 @@
+@charset 'UTF-8';
+//
+// Asset paths, relative to the compiled CSS. Both dist/css/*.css and
+// components/<name>/<name>.css sit two directories below the theme root, so
+// one set of paths works for global and component stylesheets.
+//
+// Decanter's own images, copied from node_modules/decanter/core/src/img.
+$su-image-path: '../../assets/decanter' !default;
+$basic-image-path: '../../assets/img' !default;
+$basic-svg-path: '../../assets/svg' !default;
+$fa-font-path: '../../assets/fonts' !default;
+$theme-asset-path: '../../assets/svg' !default;
+$soe-image-path: '../../assets/svg' !default;

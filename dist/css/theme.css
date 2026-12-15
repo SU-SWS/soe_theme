@@ -1,0 +1,2428 @@
+/* stylelint-disable order/properties-alphabetical-order */
+/* stylelint-enable */
+.stanford-publications.view .js-pager__items .pager__item .button, .publication .main-region .su-publication-cta .su-button, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button, .event .centered-container .cta .su-button, .su-card .su-button, a.su-button.soe-button--orange, a.su-button.soe-button--pink, a.su-button.soe-button--turquoise {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  cursor: pointer;
+  display: inline-block;
+  border: 0;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  width: auto;
+  transition: background-color 0.25s ease-in-out, color 0.25s ease-in-out;
+}
+.stanford-publications.view .js-pager__items .pager__item .button a, .publication .main-region .su-publication-cta .su-button a, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button a, .event .centered-container .cta .su-button a, .su-card .su-button a, a.su-button.soe-button--orange a, a.su-button.soe-button--pink a, a.su-button.soe-button--turquoise a {
+  font-weight: 400;
+  text-decoration: none;
+}
+.stanford-publications.view .js-pager__items .pager__item .button:active, .publication .main-region .su-publication-cta .su-button:active, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:active, .event .centered-container .cta .su-button:active, .su-card .su-button:active, a.su-button.soe-button--orange:active, a.su-button.soe-button--pink:active, a.su-button.soe-button--turquoise:active, .stanford-publications.view .js-pager__items .pager__item .button:focus, .publication .main-region .su-publication-cta .su-button:focus, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus, .event .centered-container .cta .su-button:focus, .su-card .su-button:focus, a.su-button.soe-button--orange:focus, a.su-button.soe-button--pink:focus, a.su-button.soe-button--turquoise:focus, .stanford-publications.view .js-pager__items .pager__item .button:hover, .publication .main-region .su-publication-cta .su-button:hover, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:hover, .event .centered-container .cta .su-button:hover, .su-card .su-button:hover, a.su-button.soe-button--orange:hover, a.su-button.soe-button--pink:hover, a.su-button.soe-button--turquoise:hover {
+  text-decoration: underline;
+}
+
+.soe-theme--outline {
+  outline: 0;
+  position: relative;
+}
+
+.block--local-tasks {
+  margin: 0 auto 10px;
+  z-index: 10;
+}
+.block--local-tasks ul,
+.block--local-tasks li {
+  margin: 0;
+}
+.block--local-tasks ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  margin-top: 15px;
+  padding-left: 0;
+}
+@media (max-width: 767px) {
+  .block--local-tasks ul {
+    flex-direction: column;
+    margin-top: 8px;
+  }
+}
+@media screen and (max-width: 767px) and (min-width: 610px) {
+  .block--local-tasks ul {
+    margin-top: 0;
+  }
+}
+@media (max-width: 609px) {
+  .block--local-tasks ul {
+    margin-top: 0;
+  }
+}
+.block--local-tasks ul li {
+  line-height: unset;
+}
+.block--local-tasks.sticky {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 15;
+}
+@media (max-width: 991px) {
+  .block--local-tasks.sticky {
+    position: relative;
+  }
+}
+.block--local-tasks .page-content-label {
+  order: 1;
+}
+.block--local-tasks .edit {
+  order: 3;
+}
+.block--local-tasks .delete {
+  order: 4;
+}
+@media (max-width: 767px) {
+  .block--local-tasks .delete {
+    order: 7;
+  }
+}
+.block--local-tasks .delete a::before {
+  padding-right: 1em;
+  padding-left: 1em;
+  font-family: "Font Awesome 5 Free";
+  content: "\f2ed";
+  font-size: 1.6rem;
+  font-weight: 400;
+}
+@media (min-width: 768px) {
+  .block--local-tasks .delete a::before {
+    font-size: 1.8rem;
+  }
+}
+@media (min-width: 1500px) {
+  .block--local-tasks .delete a::before {
+    font-size: 1.9rem;
+  }
+}
+.block--local-tasks .manage-display {
+  margin-left: auto;
+  order: 5;
+}
+@media (max-width: 767px) {
+  .block--local-tasks .manage-display {
+    margin-left: initial;
+  }
+}
+.block--local-tasks .layout,
+.block--local-tasks .shortcuts {
+  order: 6;
+}
+.block--local-tasks .version-history,
+.block--local-tasks .roles {
+  order: 2;
+}
+.block--local-tasks .devel {
+  display: none;
+}
+.block--local-tasks a {
+  padding: 15px;
+  font-weight: 400;
+  color: #ffffff;
+  background-color: #006cb8;
+  border-right: 1px solid #00548f;
+  border-bottom: 1px solid #00548f;
+  text-decoration: none;
+  text-wrap: nowrap;
+}
+@media (max-width: 767px) {
+  .block--local-tasks a {
+    display: block;
+  }
+}
+.block--local-tasks a:hover, .block--local-tasks a:focus, .block--local-tasks a.is-active {
+  color: #ffffff;
+  background-color: #00548f;
+}
+
+.role--anonymous .soe-theme--outline {
+  transition: none;
+}
+.role--anonymous .soe-theme--outline:focus, .role--anonymous .soe-theme--outline:hover {
+  outline: 0;
+}
+.role--anonymous .soe-theme--outline .block--local-tasks {
+  opacity: 1;
+}
+.role--anonymous .soe-theme--outline .block--local-tasks.sticky {
+  position: relative;
+}
+
+#back-to-top {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  text-align: center;
+  border-radius: 7px;
+  z-index: 5;
+}
+
+.su-link--action {
+  color: #b1040e;
+}
+.su-link--action::after {
+  background-color: #b1040e;
+}
+
+a.su-link--external {
+  text-decoration: inherit;
+}
+
+.su-link:hover {
+  text-decoration: underline;
+}
+
+.stanford-image-cta [data-extlink]::after {
+  display: none;
+}
+
+.su-local-footer .mailto {
+  text-decoration: none;
+}
+.su-local-footer .mailto svg {
+  fill: #b1040e;
+}
+.su-local-footer .mailto:hover, .su-local-footer .mailto:focus {
+  text-decoration: underline;
+}
+.su-local-footer .mailto:hover svg, .su-local-footer .mailto:focus svg {
+  fill: #2e2d29;
+}
+
+/* Set up background classes to be used in various contexts */
+.soe-bg--pink {
+  background-color: #ff5c64;
+}
+
+.soe-bg-turquoise {
+  background-color: #00ece9;
+}
+
+.soe-bg-orange {
+  background-color: #ffbd54;
+}
+
+.soe-gradient--solid-purple-lagunita {
+  background: linear-gradient(91.01deg, #53284f 3.46%, #007c92 95.48%);
+}
+
+.soe-gradient--solid-purple-green {
+  background: linear-gradient(91.01deg, #620059 3.46%, #017e7c 95.48%);
+}
+
+.soe-gradient--transparent-purple-lagunita {
+  background: linear-gradient(91.01deg, rgba(98, 0, 89, 0.9) 3.47%, rgba(0, 124, 146, 0.8) 95.48%);
+}
+
+.soe-gradient--transparent-purple-green {
+  background: linear-gradient(89.49deg, rgba(98, 0, 89, 0.9) 0.24%, rgba(1, 126, 124, 0.8) 102.73%);
+}
+
+.soe-gradient--transparent-blue-purple {
+  background: linear-gradient(89.78deg, rgba(1, 104, 149, 0.9) 0.12%, rgba(98, 0, 89, 0.8) 99.89%);
+}
+
+.soe-gradient--transparent-purple-red {
+  background: linear-gradient(270.22deg, #620059 0.12%, rgba(177, 4, 14, 0.8) 99.89%);
+  transform: rotate(-180deg);
+}
+
+.soe-gradient--transparent-blue-green {
+  background: linear-gradient(270.22deg, rgba(1, 104, 149, 0.9) 0.12%, rgba(1, 126, 124, 0.8) 99.89%);
+}
+
+.soe-gradient--solid-purple-green-banner {
+  background: linear-gradient(91.01deg, #620059 3.46%, #017e7c 95.48%);
+}
+.soe-gradient--solid-purple-green-banner .su-hero__media {
+  background: linear-gradient(91.01deg, #620059 3.46%, #017e7c 95.48%);
+}
+
+.soe-gradient--solid-purple-lagunita-banner {
+  background: linear-gradient(91.01deg, #53284f 3.46%, #007c92 95.48%);
+}
+.soe-gradient--solid-purple-lagunita-banner .su-hero__media {
+  background: linear-gradient(91.01deg, #53284f 3.46%, #007c92 95.48%);
+}
+
+@media only screen and (min-width: 0) {
+  .soe-gradient--solid-purple-green-banner,
+  .soe-gradient--solid-purple-lagunita-banner {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .soe-gradient--solid-purple-green-banner,
+  .soe-gradient--solid-purple-lagunita-banner {
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .soe-gradient--solid-purple-green-banner,
+  .soe-gradient--solid-purple-lagunita-banner {
+    padding-top: 9.5rem;
+    padding-bottom: 9.5rem;
+  }
+}
+@media only screen and (min-width: 0) {
+  .soe-gradient--solid-purple-green-banner,
+  .soe-gradient--solid-purple-lagunita-banner {
+    margin-bottom: 6.4rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .soe-gradient--solid-purple-green-banner,
+  .soe-gradient--solid-purple-lagunita-banner {
+    margin-bottom: 7.2rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .soe-gradient--solid-purple-green-banner,
+  .soe-gradient--solid-purple-lagunita-banner {
+    margin-bottom: 7.6rem;
+  }
+}
+.soe-gradient--solid-purple-green-banner,
+.soe-gradient--solid-purple-lagunita-banner {
+  margin-top: 0;
+  max-width: 100%;
+  width: 100%;
+}
+.soe-gradient--solid-purple-green-banner .su-hero,
+.soe-gradient--solid-purple-green-banner .su-hero__media,
+.soe-gradient--solid-purple-lagunita-banner .su-hero,
+.soe-gradient--solid-purple-lagunita-banner .su-hero__media {
+  min-height: -moz-fit-content;
+  min-height: fit-content;
+}
+.soe-gradient--solid-purple-green-banner .su-hero .image,
+.soe-gradient--solid-purple-green-banner .su-hero__media .image,
+.soe-gradient--solid-purple-lagunita-banner .su-hero .image,
+.soe-gradient--solid-purple-lagunita-banner .su-hero__media .image {
+  display: none;
+}
+.soe-gradient--solid-purple-green-banner .su-card.su-hero__card,
+.soe-gradient--solid-purple-green-banner .su-card__contents,
+.soe-gradient--solid-purple-lagunita-banner .su-card.su-hero__card,
+.soe-gradient--solid-purple-lagunita-banner .su-card__contents {
+  position: unset;
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  width: 100%;
+}
+.soe-gradient--solid-purple-green-banner h1,
+.soe-gradient--solid-purple-lagunita-banner h1 {
+  margin: 0 auto;
+}
+@media only screen and (min-width: 0) {
+  .soe-gradient--solid-purple-green-banner h1,
+  .soe-gradient--solid-purple-lagunita-banner h1 {
+    max-width: calc(100% - 40px);
+    width: calc(100% - 40px);
+  }
+}
+@media only screen and (min-width: 576px) {
+  .soe-gradient--solid-purple-green-banner h1,
+  .soe-gradient--solid-purple-lagunita-banner h1 {
+    max-width: calc(100% - 60px);
+    width: calc(100% - 60px);
+  }
+}
+@media only screen and (min-width: 768px) {
+  .soe-gradient--solid-purple-green-banner h1,
+  .soe-gradient--solid-purple-lagunita-banner h1 {
+    max-width: calc(100% - 100px);
+    width: calc(100% - 100px);
+  }
+}
+@media only screen and (min-width: 992px) {
+  .soe-gradient--solid-purple-green-banner h1,
+  .soe-gradient--solid-purple-lagunita-banner h1 {
+    max-width: calc(100% - 160px);
+    width: calc(100% - 160px);
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .soe-gradient--solid-purple-green-banner h1,
+  .soe-gradient--solid-purple-lagunita-banner h1 {
+    max-width: calc(100% - 200px);
+    width: calc(100% - 200px);
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .soe-gradient--solid-purple-green-banner h1,
+  .soe-gradient--solid-purple-lagunita-banner h1 {
+    max-width: 1500px;
+    width: calc(100% - 200px);
+  }
+}
+.soe-gradient--solid-purple-green-banner h1,
+.soe-gradient--solid-purple-lagunita-banner h1 {
+  color: #ffffff;
+  font-weight: 900;
+  text-align: left;
+}
+
+.section-event-list--title,
+.section-editorial-content,
+.section-event-series--header,
+.section-event-series--header {
+  background: linear-gradient(91.01deg, #620059 3.46%, #017e7c 95.48%);
+}
+
+@media only screen and (min-width: 0) {
+  .section-bgcolor--title,
+  .section-event-list--title,
+  .section-editorial-content,
+  .section-event-series--header,
+  .section-event-series--header {
+    margin-bottom: 6.4rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .section-bgcolor--title,
+  .section-event-list--title,
+  .section-editorial-content,
+  .section-event-series--header,
+  .section-event-series--header {
+    margin-bottom: 7.2rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .section-bgcolor--title,
+  .section-event-list--title,
+  .section-editorial-content,
+  .section-event-series--header,
+  .section-event-series--header {
+    margin-bottom: 7.6rem;
+  }
+}
+.section-bgcolor--title h1,
+.section-bgcolor--title h2,
+.section-bgcolor--title a,
+.section-bgcolor--title .su-event-series-dek,
+.section-bgcolor--title .su-event-dek,
+.section-bgcolor--title .su-event-sponsor,
+.section-event-list--title h1,
+.section-event-list--title h2,
+.section-event-list--title a,
+.section-event-list--title .su-event-series-dek,
+.section-event-list--title .su-event-dek,
+.section-event-list--title .su-event-sponsor,
+.section-editorial-content h1,
+.section-editorial-content h2,
+.section-editorial-content a,
+.section-editorial-content .su-event-series-dek,
+.section-editorial-content .su-event-dek,
+.section-editorial-content .su-event-sponsor,
+.section-event-series--header h1,
+.section-event-series--header h2,
+.section-event-series--header a,
+.section-event-series--header .su-event-series-dek,
+.section-event-series--header .su-event-dek,
+.section-event-series--header .su-event-sponsor,
+.section-event-series--header h1,
+.section-event-series--header h2,
+.section-event-series--header a,
+.section-event-series--header .su-event-series-dek,
+.section-event-series--header .su-event-dek,
+.section-event-series--header .su-event-sponsor {
+  color: #ffffff;
+}
+@media (max-width: 767px) {
+  .section-bgcolor--title,
+  .section-event-list--title,
+  .section-editorial-content,
+  .section-event-series--header,
+  .section-event-series--header {
+    padding: 20px;
+  }
+}
+@media (max-width: 575px) {
+  .section-bgcolor--title,
+  .section-event-list--title,
+  .section-editorial-content,
+  .section-event-series--header,
+  .section-event-series--header {
+    padding: 20px;
+  }
+}
+
+@media only screen and (min-width: 0) {
+  .section-bgcolor--title.section-event-list--title, .section-bgcolor--title.section-events-past--header, .section-bgcolor--title.section-stanford-news-views-header, .section-bgcolor--title.su-people-header, .section-bgcolor--title.section-header, .section-bgcolor--title.section-stanford-pubs-views-header {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .section-bgcolor--title.section-event-list--title, .section-bgcolor--title.section-events-past--header, .section-bgcolor--title.section-stanford-news-views-header, .section-bgcolor--title.su-people-header, .section-bgcolor--title.section-header, .section-bgcolor--title.section-stanford-pubs-views-header {
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .section-bgcolor--title.section-event-list--title, .section-bgcolor--title.section-events-past--header, .section-bgcolor--title.section-stanford-news-views-header, .section-bgcolor--title.su-people-header, .section-bgcolor--title.section-header, .section-bgcolor--title.section-stanford-pubs-views-header {
+    padding-top: 9.5rem;
+    padding-bottom: 9.5rem;
+  }
+}
+.section-bgcolor--title.section-event-list--title .heading-h1, .section-bgcolor--title.section-events-past--header .heading-h1, .section-bgcolor--title.section-stanford-news-views-header .heading-h1, .section-bgcolor--title.su-people-header .heading-h1, .section-bgcolor--title.section-header .heading-h1, .section-bgcolor--title.section-stanford-pubs-views-header .heading-h1 {
+  margin: 0;
+}
+
+.person {
+  background: linear-gradient(180deg, #175f5f 0%, #4d5054 32.56%);
+  color: #ffffff;
+}
+
+.section-editorial-content .node-stanford-page-title {
+  margin-top: 0;
+}
+
+.section-bgcolor--title.section-stanford-news-views-header {
+  left: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  max-width: 100vw;
+  position: relative;
+  right: 50%;
+  width: 100vw;
+}
+.section-bgcolor--title.section-editorial-content.su-people-header, .section-bgcolor--title.section-editorial-content.section-event-list--title, .section-bgcolor--title.section-editorial-content.section-pubs-list--title {
+  left: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  max-width: 100vw;
+  position: relative;
+  right: 50%;
+  width: 100vw;
+}
+.section-bgcolor--title h1 {
+  margin: 0;
+}
+
+@media only screen and (min-width: 0) {
+  .page-news .jumpstart-ui--one-column.centered-container,
+  .page-people .jumpstart-ui--one-column.centered-container,
+  .page-events .jumpstart-ui--one-column.centered-container,
+  .page-publications .jumpstart-ui--one-column.centered-container {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .page-news .jumpstart-ui--one-column.centered-container,
+  .page-people .jumpstart-ui--one-column.centered-container,
+  .page-events .jumpstart-ui--one-column.centered-container,
+  .page-publications .jumpstart-ui--one-column.centered-container {
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .page-news .jumpstart-ui--one-column.centered-container,
+  .page-people .jumpstart-ui--one-column.centered-container,
+  .page-events .jumpstart-ui--one-column.centered-container,
+  .page-publications .jumpstart-ui--one-column.centered-container {
+    padding-top: 9.5rem;
+    padding-bottom: 9.5rem;
+  }
+}
+@media only screen and (min-width: 0) {
+  .page-news .jumpstart-ui--one-column.centered-container,
+  .page-people .jumpstart-ui--one-column.centered-container,
+  .page-events .jumpstart-ui--one-column.centered-container,
+  .page-publications .jumpstart-ui--one-column.centered-container {
+    margin-bottom: 6.4rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .page-news .jumpstart-ui--one-column.centered-container,
+  .page-people .jumpstart-ui--one-column.centered-container,
+  .page-events .jumpstart-ui--one-column.centered-container,
+  .page-publications .jumpstart-ui--one-column.centered-container {
+    margin-bottom: 7.2rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .page-news .jumpstart-ui--one-column.centered-container,
+  .page-people .jumpstart-ui--one-column.centered-container,
+  .page-events .jumpstart-ui--one-column.centered-container,
+  .page-publications .jumpstart-ui--one-column.centered-container {
+    margin-bottom: 7.6rem;
+  }
+}
+.page-news .jumpstart-ui--one-column.centered-container,
+.page-people .jumpstart-ui--one-column.centered-container,
+.page-events .jumpstart-ui--one-column.centered-container,
+.page-publications .jumpstart-ui--one-column.centered-container {
+  background: linear-gradient(91.01deg, #620059 3.46%, #017e7c 95.48%);
+  margin-top: 0;
+  max-width: 100%;
+  width: 100%;
+}
+.page-news .node-stanford-page-title,
+.page-people .node-stanford-page-title,
+.page-events .node-stanford-page-title,
+.page-publications .node-stanford-page-title {
+  margin-top: 0;
+}
+.page-news .node-stanford-page-title h1,
+.page-people .node-stanford-page-title h1,
+.page-events .node-stanford-page-title h1,
+.page-publications .node-stanford-page-title h1 {
+  margin: 0 auto;
+}
+@media only screen and (min-width: 0) {
+  .page-news .node-stanford-page-title h1,
+  .page-people .node-stanford-page-title h1,
+  .page-events .node-stanford-page-title h1,
+  .page-publications .node-stanford-page-title h1 {
+    max-width: calc(100% - 40px);
+    width: calc(100% - 40px);
+  }
+}
+@media only screen and (min-width: 576px) {
+  .page-news .node-stanford-page-title h1,
+  .page-people .node-stanford-page-title h1,
+  .page-events .node-stanford-page-title h1,
+  .page-publications .node-stanford-page-title h1 {
+    max-width: calc(100% - 60px);
+    width: calc(100% - 60px);
+  }
+}
+@media only screen and (min-width: 768px) {
+  .page-news .node-stanford-page-title h1,
+  .page-people .node-stanford-page-title h1,
+  .page-events .node-stanford-page-title h1,
+  .page-publications .node-stanford-page-title h1 {
+    max-width: calc(100% - 100px);
+    width: calc(100% - 100px);
+  }
+}
+@media only screen and (min-width: 992px) {
+  .page-news .node-stanford-page-title h1,
+  .page-people .node-stanford-page-title h1,
+  .page-events .node-stanford-page-title h1,
+  .page-publications .node-stanford-page-title h1 {
+    max-width: calc(100% - 160px);
+    width: calc(100% - 160px);
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .page-news .node-stanford-page-title h1,
+  .page-people .node-stanford-page-title h1,
+  .page-events .node-stanford-page-title h1,
+  .page-publications .node-stanford-page-title h1 {
+    max-width: calc(100% - 200px);
+    width: calc(100% - 200px);
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .page-news .node-stanford-page-title h1,
+  .page-people .node-stanford-page-title h1,
+  .page-events .node-stanford-page-title h1,
+  .page-publications .node-stanford-page-title h1 {
+    max-width: 1500px;
+    width: calc(100% - 200px);
+  }
+}
+.page-news .node-stanford-page-title h1,
+.page-people .node-stanford-page-title h1,
+.page-events .node-stanford-page-title h1,
+.page-publications .node-stanford-page-title h1 {
+  color: #ffffff;
+  font-weight: 900;
+}
+
+@media only screen and (min-width: 0) {
+  .su-event-series-title h1 {
+    padding-top: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .su-event-series-title h1 {
+    padding-top: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .su-event-series-title h1 {
+    padding-top: 9.5rem;
+  }
+}
+
+a.su-button.su-link--external:hover::after, a.su-button.su-link--external:focus::after {
+  background-color: #ffffff;
+}
+a.su-button:hover, a.su-button:focus {
+  text-decoration: underline;
+  cursor: pointer;
+}
+a.su-button.soe-button--turquoise {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+a.su-button.soe-button--turquoise::after, a.su-button.soe-button--turquoise::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+a.su-button.soe-button--turquoise:hover, a.su-button.soe-button--turquoise:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+a.su-button.soe-button--turquoise:hover::after, a.su-button.soe-button--turquoise:hover::before, a.su-button.soe-button--turquoise:focus::after, a.su-button.soe-button--turquoise:focus::before {
+  background-color: #ffffff;
+}
+a.su-button.soe-button--turquoise:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+a.su-button.soe-button--turquoise {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+a.su-button.soe-button--turquoise:hover, a.su-button.soe-button--turquoise:focus {
+  cursor: pointer;
+}
+a.su-button.soe-button--turquoise {
+  background-color: #00ece9;
+  color: #000;
+}
+a.su-button.soe-button--turquoise::after {
+  background-color: #000;
+}
+a.su-button.soe-button--pink {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+a.su-button.soe-button--pink::after, a.su-button.soe-button--pink::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+a.su-button.soe-button--pink:hover, a.su-button.soe-button--pink:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+a.su-button.soe-button--pink:hover::after, a.su-button.soe-button--pink:hover::before, a.su-button.soe-button--pink:focus::after, a.su-button.soe-button--pink:focus::before {
+  background-color: #ffffff;
+}
+a.su-button.soe-button--pink:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+a.su-button.soe-button--pink {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+a.su-button.soe-button--pink:hover, a.su-button.soe-button--pink:focus {
+  cursor: pointer;
+}
+a.su-button.soe-button--pink {
+  background-color: #ff5c64;
+  color: #000;
+}
+a.su-button.soe-button--pink::after {
+  background-color: #000;
+}
+a.su-button.soe-button--orange {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+a.su-button.soe-button--orange::after, a.su-button.soe-button--orange::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+a.su-button.soe-button--orange:hover, a.su-button.soe-button--orange:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+a.su-button.soe-button--orange:hover::after, a.su-button.soe-button--orange:hover::before, a.su-button.soe-button--orange:focus::after, a.su-button.soe-button--orange:focus::before {
+  background-color: #ffffff;
+}
+a.su-button.soe-button--orange:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+a.su-button.soe-button--orange {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+a.su-button.soe-button--orange:hover, a.su-button.soe-button--orange:focus {
+  cursor: pointer;
+}
+a.su-button.soe-button--orange {
+  background-color: #ffbd54;
+  color: #000;
+}
+a.su-button.soe-button--orange::after {
+  background-color: #000;
+}
+
+.su-card .su-button {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+.su-card .su-button::after, .su-card .su-button::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+.su-card .su-button:hover, .su-card .su-button:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+.su-card .su-button:hover::after, .su-card .su-button:hover::before, .su-card .su-button:focus::after, .su-card .su-button:focus::before {
+  background-color: #ffffff;
+}
+.su-card .su-button:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+.su-card .su-button {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+.su-card .su-button:hover, .su-card .su-button:focus {
+  cursor: pointer;
+}
+.su-card .su-button {
+  background-color: #00ece9;
+  color: #000;
+  color: #000;
+}
+.su-card .su-button:hover, .su-card .su-button:focus {
+  text-decoration: underline;
+}
+.su-card .su-button.su-link--external::after {
+  background-color: #000;
+}
+
+.more-link a {
+  border: 1px solid #C6C6C6;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.13), 0px 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+.stanford-stories.stanford-stories-cta-link a::after {
+  background-color: #ffffff;
+}
+
+div.su-link--external::after {
+  display: none;
+}
+
+.su-cta-list-paragraph .su-cta-list-paragraph__header h2 {
+  font-weight: 900;
+  font-size: inherit;
+}
+
+.event .section-editorial-content {
+  color: #ffffff;
+}
+.event .section-editorial-content .su-event-type a {
+  color: #ffffff;
+}
+.event .section-editorial-content .su-event-type a:hover {
+  text-decoration: underline;
+}
+.event .section-editorial-content .su-event-label-past {
+  color: #ffffff;
+}
+.event .su-event-headline,
+.event .su-event-subheadline {
+  font-weight: 900;
+}
+@media only screen and (min-width: 0) {
+  .event .su-event-sponsor {
+    padding-bottom: 4rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .event .su-event-sponsor {
+    padding-bottom: 4.5rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .event .su-event-sponsor {
+    padding-bottom: 4.75rem;
+  }
+}
+.event .centered-container .cta .su-button {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+.event .centered-container .cta .su-button::after, .event .centered-container .cta .su-button::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+.event .centered-container .cta .su-button:hover, .event .centered-container .cta .su-button:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+.event .centered-container .cta .su-button:hover::after, .event .centered-container .cta .su-button:hover::before, .event .centered-container .cta .su-button:focus::after, .event .centered-container .cta .su-button:focus::before {
+  background-color: #ffffff;
+}
+.event .centered-container .cta .su-button:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+.event .centered-container .cta .su-button {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+.event .centered-container .cta .su-button:hover, .event .centered-container .cta .su-button:focus {
+  cursor: pointer;
+}
+.event .centered-container .cta .su-button {
+  background-color: #ff5c64;
+  color: #000;
+  color: #000;
+}
+.event .centered-container .cta .su-button a {
+  color: #000;
+}
+.event .centered-container .cta .su-button a::after {
+  background-color: #000;
+}
+.event .centered-container .cta .su-button:hover, .event .centered-container .cta .su-button:focus {
+  color: #ffffff;
+}
+.event .centered-container .cta .su-button:hover a, .event .centered-container .cta .su-button:focus a {
+  color: #ffffff;
+}
+.event .centered-container .cta .su-button:hover a::after, .event .centered-container .cta .su-button:focus a::after {
+  background-color: #ffffff;
+}
+.event .centered-container .cta .su-link--external::after {
+  background-color: #ffffff;
+}
+
+.su-event-card .su-event-list-item__details h2,
+.stanford-events-more-events-block .su-event-list-item__details h2 {
+  font-size: 1.5625em;
+  line-height: 1.5;
+}
+.su-event-card .su-event-list-item__details h2 a,
+.su-event-card .su-event-list-item__details h2 a:link,
+.su-event-card .su-event-list-item__details h2 a:visited,
+.su-event-card .su-event-list-item__details h2 a:focus,
+.stanford-events-more-events-block .su-event-list-item__details h2 a,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:link,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:visited,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:focus {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+}
+.su-event-card .su-event-list-item__details h2 a:hover,
+.su-event-card .su-event-list-item__details h2 a:link:hover,
+.su-event-card .su-event-list-item__details h2 a:visited:hover,
+.su-event-card .su-event-list-item__details h2 a:focus:hover,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:hover,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:link:hover,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:visited:hover,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:focus:hover {
+  text-decoration-color: #2e2d29;
+  color: #000;
+  text-decoration: none;
+}
+.su-event-card .su-event-list-item__details h2 a::after,
+.su-event-card .su-event-list-item__details h2 a:link::after,
+.su-event-card .su-event-list-item__details h2 a:visited::after,
+.su-event-card .su-event-list-item__details h2 a:focus::after,
+.stanford-events-more-events-block .su-event-list-item__details h2 a::after,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:link::after,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:visited::after,
+.stanford-events-more-events-block .su-event-list-item__details h2 a:focus::after {
+  background: #2e2d29;
+  border-bottom: 0;
+}
+.su-event-card .su-date-stacked .su-event-end-date,
+.su-event-card .su-date-stacked .su-event-start-date,
+.stanford-events-more-events-block .su-date-stacked .su-event-end-date,
+.stanford-events-more-events-block .su-date-stacked .su-event-start-date {
+  font-weight: 900;
+}
+.su-event-card .more-link a,
+.stanford-events-more-events-block .more-link a {
+  background-color: #ff5c64;
+}
+.su-event-card a,
+.su-event-card a:link,
+.su-event-card a:visited,
+.su-event-card a:focus,
+.stanford-events-more-events-block a,
+.stanford-events-more-events-block a:link,
+.stanford-events-more-events-block a:visited,
+.stanford-events-more-events-block a:focus {
+  color: #000;
+  font-weight: 400;
+  text-decoration: none;
+}
+.su-event-card a:hover,
+.stanford-events-more-events-block a:hover {
+  text-decoration: underline;
+}
+
+.su-event-card.su-event-list-item .su-event-list-item__details h2 {
+  line-height: 1.5;
+}
+.su-event-card.su-event-list-item .su-event-list-item__details h2 > a:active, .su-event-card.su-event-list-item .su-event-list-item__details h2 > a:hover, .su-event-card.su-event-list-item .su-event-list-item__details h2 > a:focus {
+  text-decoration-color: #2e2d29;
+  color: #2e2d29;
+  text-decoration: none;
+}
+
+.su-event-schedule h2 {
+  line-height: 1.5;
+}
+.su-event-schedule h2 .block__title,
+.su-event-schedule h2 .grouping-title {
+  font-weight: 900;
+}
+.su-event-schedule .su-event-schedule__headline a {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  color: #2e2d29;
+}
+.su-event-schedule .su-event-schedule__headline a:visited, .su-event-schedule .su-event-schedule__headline a:link, .su-event-schedule .su-event-schedule__headline a:focus {
+  text-decoration-color: #2e2d29;
+}
+.su-event-schedule .su-event-schedule__time {
+  font-weight: 900;
+}
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a,
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a:link,
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a:visited,
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a:focus {
+  color: #006cb8;
+  font-weight: 900;
+  text-decoration: none;
+}
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a::after,
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a:link::after,
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a:visited::after,
+.su-event-schedule .su-person-cta .su-person-cta__content .su-person-cta__name a:focus::after {
+  background: #006cb8;
+}
+.su-event-schedule .su-event-schedule__location .address {
+  margin-left: 20px;
+}
+.su-event-schedule .su-event-schedule__location .address::before {
+  font-size: 1.8rem;
+  line-height: 1.3;
+}
+@media (max-width: 767px) {
+  .su-event-schedule .su-event-schedule__location .address::before {
+    font-size: 1.6rem;
+  }
+}
+.su-event-schedule .su-event-schedule__location .address::before {
+  content: "\f3c5";
+  color: #2e2d29;
+  font-family: "Font Awesome 5 Free";
+  font-weight: 600;
+  position: absolute;
+  margin-left: -20px;
+}
+
+@media only screen and (min-width: 0) {
+  .section-events-list--content .main-region {
+    padding-top: 3.2rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .section-events-list--content .main-region {
+    padding-top: 3.6rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .section-events-list--content .main-region {
+    padding-top: 3.8rem;
+  }
+}
+
+.stanford-events-list-page .su-event-list-item .event-list-item__type a,
+.su-event-series-items .su-event-list-item .event-list-item__type a,
+.stanford-event-series-list-all .su-event-list-item .event-list-item__type a,
+.stanford-events-past-past-events-block .su-event-list-item .event-list-item__type a {
+  font-weight: 400;
+}
+.stanford-events-list-page .su-event-list-item .event-list-item__type a:hover,
+.su-event-series-items .su-event-list-item .event-list-item__type a:hover,
+.stanford-event-series-list-all .su-event-list-item .event-list-item__type a:hover,
+.stanford-events-past-past-events-block .su-event-list-item .event-list-item__type a:hover {
+  color: #2e2d29;
+  text-decoration: underline;
+}
+.stanford-events-list-page .su-event-list-item h2,
+.su-event-series-items .su-event-list-item h2,
+.stanford-event-series-list-all .su-event-list-item h2,
+.stanford-events-past-past-events-block .su-event-list-item h2 {
+  line-height: 1.5;
+}
+.stanford-events-list-page .su-event-list-item h2 a,
+.su-event-series-items .su-event-list-item h2 a,
+.stanford-event-series-list-all .su-event-list-item h2 a,
+.stanford-events-past-past-events-block .su-event-list-item h2 a {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  color: #2e2d29;
+}
+.stanford-events-list-page .su-event-list-item h2 a:hover, .stanford-events-list-page .su-event-list-item h2 a:focus, .stanford-events-list-page .su-event-list-item h2 a:active,
+.su-event-series-items .su-event-list-item h2 a:hover,
+.su-event-series-items .su-event-list-item h2 a:focus,
+.su-event-series-items .su-event-list-item h2 a:active,
+.stanford-event-series-list-all .su-event-list-item h2 a:hover,
+.stanford-event-series-list-all .su-event-list-item h2 a:focus,
+.stanford-event-series-list-all .su-event-list-item h2 a:active,
+.stanford-events-past-past-events-block .su-event-list-item h2 a:hover,
+.stanford-events-past-past-events-block .su-event-list-item h2 a:focus,
+.stanford-events-past-past-events-block .su-event-list-item h2 a:active {
+  text-decoration-color: #2e2d29;
+}
+.stanford-events-list-page .su-event-list-item h2 a::after,
+.su-event-series-items .su-event-list-item h2 a::after,
+.stanford-event-series-list-all .su-event-list-item h2 a::after,
+.stanford-events-past-past-events-block .su-event-list-item h2 a::after {
+  background: #2e2d29;
+  border-bottom: 0;
+}
+.stanford-events-list-page .su-event-list-item .su-event-list-item__date .su-event-end-date,
+.stanford-events-list-page .su-event-list-item .su-event-list-item__date .su-event-start-date,
+.su-event-series-items .su-event-list-item .su-event-list-item__date .su-event-end-date,
+.su-event-series-items .su-event-list-item .su-event-list-item__date .su-event-start-date,
+.stanford-event-series-list-all .su-event-list-item .su-event-list-item__date .su-event-end-date,
+.stanford-event-series-list-all .su-event-list-item .su-event-list-item__date .su-event-start-date,
+.stanford-events-past-past-events-block .su-event-list-item .su-event-list-item__date .su-event-end-date,
+.stanford-events-past-past-events-block .su-event-list-item .su-event-list-item__date .su-event-start-date {
+  font-weight: 900;
+}
+.stanford-events-list-page .js-pager__items .pager__item .button,
+.su-event-series-items .js-pager__items .pager__item .button,
+.stanford-event-series-list-all .js-pager__items .pager__item .button,
+.stanford-events-past-past-events-block .js-pager__items .pager__item .button {
+  border: 1px solid #C6C6C6;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.13), 0px 3px 6px rgba(0, 0, 0, 0.1);
+  background-color: #00ece9;
+  color: #000;
+}
+.stanford-events-list-page .js-pager__items .pager__item .button:hover,
+.su-event-series-items .js-pager__items .pager__item .button:hover,
+.stanford-event-series-list-all .js-pager__items .pager__item .button:hover,
+.stanford-events-past-past-events-block .js-pager__items .pager__item .button:hover {
+  color: #ffffff;
+}
+
+.stanford-events-list-page-filtered .su-event-list-item .event-list-item__type a {
+  font-weight: 400;
+}
+.stanford-events-list-page-filtered .su-event-list-item .event-list-item__type a:hover {
+  color: #2e2d29;
+}
+.stanford-events-list-page-filtered .su-event-list-item h2 {
+  line-height: 1.5;
+}
+.stanford-events-list-page-filtered .su-event-list-item h2 a {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  color: #b1040e;
+  text-decoration: none;
+}
+.stanford-events-list-page-filtered .su-event-list-item h2 a:hover, .stanford-events-list-page-filtered .su-event-list-item h2 a:focus, .stanford-events-list-page-filtered .su-event-list-item h2 a:active {
+  text-decoration-color: #2e2d29;
+}
+.stanford-events-list-page-filtered .su-event-list-item h2 a::after {
+  background: #2e2d29;
+  border-bottom: 0;
+}
+
+@media only screen and (min-width: 0) {
+  .stanford-event-series-list-all {
+    padding-top: 3.2rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .stanford-event-series-list-all {
+    padding-top: 3.6rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .stanford-event-series-list-all {
+    padding-top: 3.8rem;
+  }
+}
+
+@media only screen and (min-width: 0) {
+  .section-event-series--header .node-stanford-event-series-title {
+    padding-top: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .section-event-series--header .node-stanford-event-series-title {
+    padding-top: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .section-event-series--header .node-stanford-event-series-title {
+    padding-top: 9.5rem;
+  }
+}
+.section-event-series--header .node-stanford-event-series-title {
+  margin-top: 0;
+}
+
+.view.stanford-events.cards .su-list-unstyled.grid-container-3 {
+  display: flex;
+  justify-content: flex-start;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+.view.stanford-events.cards .su-list-unstyled.grid-container-3 li {
+  flex: 1 1 min-content;
+}
+
+@media only screen and (min-width: 0) {
+  .node-stanford-page-su-page-banner {
+    margin-bottom: 9.6rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .node-stanford-page-su-page-banner {
+    margin-bottom: 10.8rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .node-stanford-page-su-page-banner {
+    margin-bottom: 11.4rem;
+  }
+}
+
+.su-hero {
+  align-items: center;
+}
+.su-hero .su-hero__card {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  left: auto;
+  top: auto;
+  text-align: center;
+  max-width: 120rem;
+}
+.su-hero .su-hero__card .su-card__superhead {
+  max-width: 340px;
+  margin: 0 auto;
+}
+.su-hero .su-hero__card p {
+  max-width: 750px;
+  margin: 0 auto;
+}
+@media (max-width: 767px) {
+  .su-hero .su-hero__card {
+    text-align: left;
+    width: unset;
+  }
+}
+.su-hero .su-hero__card .su-card__contents {
+  color: #ffffff;
+}
+.su-hero .su-hero__card .su-card__contents span {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.25em;
+  font-weight: 900;
+}
+.su-hero .su-hero__card .su-card__contents h2 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 2.44140625em;
+  font-weight: 900;
+  font-weight: 900;
+}
+@media only screen and (min-width: 768px) {
+  .su-hero .su-hero__card .su-card__contents p {
+    font-size: 2.1rem;
+    line-height: 1.7;
+  }
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button::after, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button:hover, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button:hover::after, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:hover::before, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus::after, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus::before {
+  background-color: #ffffff;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button:hover, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus {
+  cursor: pointer;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button {
+  background-color: #ffbd54;
+  color: #000;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button:hover, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button:focus {
+  text-decoration: underline;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button.su-link--external::after {
+  background-color: #2e2d29;
+}
+.su-hero .su-hero__card .su-card__contents .su-card__button .su-button.su-link--external:hover::after, .su-hero .su-hero__card .su-card__contents .su-card__button .su-button.su-link--external:focus::after {
+  background-color: #ffffff;
+}
+
+.ptype-stanford-layout .su-image-cta-paragraph__image .field-media-image {
+  transition: transform 1s ease;
+  transform: scale(1);
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph {
+  cursor: pointer;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover .su-image-cta-paragraph__image {
+  overflow: hidden;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover .su-image-cta-paragraph__image .field-media-image {
+  transform: scale(1.02);
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover a {
+  color: #ffffff;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover a:hover, .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover a:focus {
+  text-decoration: underline;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover a:hover::after, .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover a:focus::after {
+  background-color: #ffffff;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover .su-image-cta-paragraph__link {
+  color: #ffffff;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover .su-image-cta-paragraph__link::after {
+  background-color: #ffffff;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external {
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external::after {
+    height: 10px;
+    width: 10px;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+            mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+  }
+  .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external:hover::after, .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external:focus::after {
+    background-color: #2e2d29;
+  }
+  .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external::after {
+    margin-right: 0.3em;
+    margin-left: 0.4em;
+    background-color: #006cb8;
+    transition: transform 0.2s ease-in-out, -webkit-mask-image 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, mask-image 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, mask-image 0.2s ease-in-out, -webkit-mask-image 0.2s ease-in-out;
+  }
+  .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external:hover::after, .ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external:focus::after {
+    transform: translate3d(0.15em, -0.15em, 0);
+  }
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph .su-link--external::after {
+  background-color: #000;
+}
+.ptype-stanford-layout .ptype-stanford-image-cta .su-image-cta-paragraph__link:has(.su-link--external)::after {
+  display: none;
+}
+
+.paragraph-item:nth-of-type(even) .layout > div:first-of-type .ptype-stanford-image-cta .su-image-cta-paragraph {
+  background-color: #ffbd54;
+}
+.paragraph-item:nth-of-type(even) .layout > div:first-of-type .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+.paragraph-item:nth-of-type(even) .layout > div:nth-of-type(2) .ptype-stanford-image-cta .su-image-cta-paragraph {
+  background-color: #00ece9;
+}
+.paragraph-item:nth-of-type(even) .layout > div:nth-of-type(2) .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+.paragraph-item:nth-of-type(even) .layout > div:nth-of-type(3) .ptype-stanford-image-cta .su-image-cta-paragraph {
+  background-color: #ff5c64;
+}
+.paragraph-item:nth-of-type(even) .layout > div:nth-of-type(3) .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+
+.paragraph-item:nth-of-type(odd) .layout > div:first-of-type .ptype-stanford-image-cta .su-image-cta-paragraph {
+  background-color: #00ece9;
+}
+.paragraph-item:nth-of-type(odd) .layout > div:first-of-type .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+.paragraph-item:nth-of-type(odd) .layout > div:nth-of-type(2) .ptype-stanford-image-cta .su-image-cta-paragraph {
+  background-color: #ff5c64;
+}
+.paragraph-item:nth-of-type(odd) .layout > div:nth-of-type(2) .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+.paragraph-item:nth-of-type(odd) .layout > div:nth-of-type(3) .ptype-stanford-image-cta .su-image-cta-paragraph {
+  background-color: #ffbd54;
+}
+.paragraph-item:nth-of-type(odd) .layout > div:nth-of-type(3) .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+
+.layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover {
+  background-color: #2e2d29;
+}
+.layout .ptype-stanford-image-cta .su-image-cta-paragraph:hover .su-link--external::after {
+  background-color: #ffffff;
+}
+.layout .su-image-cta-paragraph {
+  overflow: hidden;
+}
+.layout .su-image-cta-paragraph .su-image-cta-paragraph__link a {
+  color: #000;
+  text-decoration: none;
+}
+.layout .su-image-cta-paragraph .su-image-cta-paragraph__link a:hover, .layout .su-image-cta-paragraph .su-image-cta-paragraph__link a:focus {
+  color: #ffffff;
+}
+.layout .su-image-cta-paragraph .su-image-cta-paragraph__link::after {
+  background-color: #2e2d29;
+}
+.layout .su-image-cta-paragraph .su-image-cta-paragraph__link::after:hover, .layout .su-image-cta-paragraph .su-image-cta-paragraph__link::after:focus, .layout .su-image-cta-paragraph .su-image-cta-paragraph__link::after:active {
+  background-color: #ffffff;
+}
+
+@media only screen and (min-width: 0) {
+  .stanford-event-types,
+  .news-topics {
+    margin-bottom: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .stanford-event-types,
+  .news-topics {
+    margin-bottom: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .stanford-event-types,
+  .news-topics {
+    margin-bottom: 9.5rem;
+  }
+}
+
+.su-news-list h2 {
+  line-height: 1.5;
+}
+.su-news-list .su-news-article a h2 {
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  color: #2e2d29;
+}
+.su-news-list .su-news-article a h2:focus, .su-news-list .su-news-article a h2:active, .su-news-list .su-news-article a h2:hover {
+  text-decoration: none;
+}
+.su-news-list .su-news-article a:focus, .su-news-list .su-news-article a:active, .su-news-list .su-news-article a:hover {
+  text-decoration: none;
+}
+.su-news-list .su-news-article a:focus h2, .su-news-list .su-news-article a:active h2, .su-news-list .su-news-article a:hover h2 {
+  text-decoration-color: #2e2d29;
+}
+.su-news-list .su-news-article a::after {
+  background-color: #2e2d29;
+}
+@media only screen and (min-width: 0) {
+  .su-news-list .su-news-article .su-news-list__item__date {
+    margin-bottom: 2.31rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .su-news-list .su-news-article .su-news-list__item__date {
+    margin-bottom: 2.6rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .su-news-list .su-news-article .su-news-list__item__date {
+    margin-bottom: 2.74rem;
+  }
+}
+.su-news-list .su-news-article .su-news-list__topics a {
+  color: #006cb8;
+  text-decoration: underline;
+}
+
+.js-pager__items .pager__item .button {
+  border: 1px solid #C6C6C6;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.13), 0px 3px 6px rgba(0, 0, 0, 0.1);
+  background-color: #00ece9;
+  color: #000;
+}
+.js-pager__items .pager__item .button:hover {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+
+@media only screen and (min-width: 0) {
+  .stanford-news-vertical-teaser-term .su-list-unstyled {
+    margin-bottom: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .stanford-news-vertical-teaser-term .su-list-unstyled {
+    margin-bottom: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .stanford-news-vertical-teaser-term .su-list-unstyled {
+    margin-bottom: 9.5rem;
+  }
+}
+.stanford-news-vertical-teaser-term .su-news-vertical-teaser.su-card {
+  margin-bottom: 0;
+}
+
+.stanford-news--cards:not(:has(.news-spotlight)) h2,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) h2,
+.ds-entity--stanford-news:not(.news-spotlight) h2 {
+  line-height: 1.5;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-list-unstyled a,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-list-unstyled a,
+.ds-entity--stanford-news:not(.news-spotlight) .su-list-unstyled a {
+  color: #2e2d29;
+  text-decoration: none;
+}
+@media only screen and (min-width: 0) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header {
+    margin-right: 3.2rem;
+    margin-bottom: 1.6rem;
+    margin-left: 3.2rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header {
+    margin-right: 3.6rem;
+    margin-bottom: 1.8rem;
+    margin-left: 3.6rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header {
+    margin-right: 3.8rem;
+    margin-bottom: 1.9rem;
+    margin-left: 3.8rem;
+  }
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header {
+  display: block;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link {
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link::after {
+    margin-right: 0.3em;
+    margin-bottom: 0;
+    margin-left: 0.4em;
+    height: 1.8rem;
+    width: 1.8rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+            mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+    background-color: #006cb8;
+  }
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link:hover::after, .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link:focus::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:hover::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:focus::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:hover::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:focus::after {
+    background-color: #2e2d29;
+  }
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #00ece9;
+  display: inline;
+  font-weight: 900;
+  margin: 0;
+  animation: none;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link:hover, .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link:focus,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:hover,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:focus,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:hover,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link:focus {
+  text-decoration: underline;
+  text-decoration-color: #2e2d29;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link::after,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link::after,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link::after {
+  background-color: #2e2d29;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external {
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after {
+    height: 1.3rem;
+    width: 1.3rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+            mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+  }
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover::after, .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus::after {
+    background-color: #2e2d29;
+  }
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after {
+    margin-right: 0.3em;
+    margin-left: 0.4em;
+    background-color: #006cb8;
+    transition: transform 0.2s ease-in-out, -webkit-mask-image 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, mask-image 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, mask-image 0.2s ease-in-out, -webkit-mask-image 0.2s ease-in-out;
+  }
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover::after, .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover::after,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover::after,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus::after {
+    transform: translate3d(0.15em, -0.15em, 0);
+  }
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #00ece9;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external::after {
+  background-color: #2e2d29;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover, .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:hover,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-news-header .su-link.su-link--external:focus {
+  text-decoration: underline;
+  text-decoration-color: #2e2d29;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-date,
+.stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+.ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek {
+  color: #2e2d29;
+}
+@media only screen and (min-width: 0) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek {
+    margin-bottom: 1.6rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek {
+    margin-bottom: 1.8rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .stanford-news--cards:not(:has(.news-spotlight)) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .stanford-news-vertical-teaser-term:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-date,
+  .ds-entity--stanford-news:not(.news-spotlight) .su-news-vertical-teaser .su-card__contents .su-news-dek {
+    margin-bottom: 1.9rem;
+  }
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .stanford-news--cards > .more-link a,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .stanford-news--cards > .more-link a,
+.ds-entity--stanford-news:not(.news-spotlight) .stanford-news--cards > .more-link a {
+  background-color: #00ece9;
+  color: #000;
+}
+.stanford-news--cards:not(:has(.news-spotlight)) .stanford-news--cards > .more-link a:hover,
+.stanford-news-vertical-teaser-term:not(.news-spotlight) .stanford-news--cards > .more-link a:hover,
+.ds-entity--stanford-news:not(.news-spotlight) .stanford-news--cards > .more-link a:hover {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+
+.node-page--stanford-news .border-color--turquoise {
+  border-color: #00ece9;
+}
+.node-page--stanford-news .border-color--orange {
+  border-color: #ffbd54;
+}
+.node-page--stanford-news .border-color--pink {
+  border-color: #ff5c64;
+}
+.node-page--stanford-news .su-news-spotlight-header .node-stanford-news-title .title,
+.node-page--stanford-news .su-news-spotlight-header .su-news-quote {
+  font-family: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+.node-page--stanford-news .su-news-spotlight-header .su-news-spotlight-filters {
+  border-top: 0 solid transparent;
+}
+
+.news-spotlight .su-media__wrapper {
+  padding: 3.6rem 3.6rem 0 3.6rem;
+}
+.news-spotlight .su-card .su-card__contents .su-news-dek > p {
+  font-family: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+}
+
+.su-news-spotlight-header .field-media-image,
+.news-spotlight .field-media-image {
+  border-radius: 100%;
+  border-width: 1rem;
+  border-style: solid;
+  overflow: hidden;
+}
+
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled li:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity div:has(.news-spotlight):nth-child(6n+1) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity li:has(.news-spotlight):nth-child(6n+1) .field-media-image {
+  border-color: #00ece9;
+}
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled li:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity div:has(.news-spotlight):nth-child(6n+2) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity li:has(.news-spotlight):nth-child(6n+2) .field-media-image {
+  border-color: #ff5c64;
+}
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled li:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity div:has(.news-spotlight):nth-child(6n+3) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity li:has(.news-spotlight):nth-child(6n+3) .field-media-image {
+  border-color: #ffbd54;
+}
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled li:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity div:has(.news-spotlight):nth-child(6n+4) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity li:has(.news-spotlight):nth-child(6n+4) .field-media-image {
+  border-color: #ff5c64;
+}
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled li:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity div:has(.news-spotlight):nth-child(6n+5) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity li:has(.news-spotlight):nth-child(6n+5) .field-media-image {
+  border-color: #ffbd54;
+}
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-filtered-lists:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.ptype-stanford-entity:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .su-list-unstyled li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--list:has(.news-spotlight) .stanford-entity li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--cards-spotlight .su-list-unstyled li:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity div:has(.news-spotlight):nth-child(6n+6) .field-media-image,
+.stanford-news--cards-spotlight .stanford-entity li:has(.news-spotlight):nth-child(6n+6) .field-media-image {
+  border-color: #00ece9;
+}
+
+.stanford-person-terms-term-name-h1 .page-title {
+  margin: 0;
+}
+
+div[class^=stanford-people-grid] .views-col {
+  word-wrap: break-word;
+}
+div[class^=stanford-people-grid] .js-pager__items .pager__item .button {
+  border: 1px solid #C6C6C6;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.13), 0px 3px 6px rgba(0, 0, 0, 0.1);
+  background-color: #00ece9;
+  color: #000;
+}
+div[class^=stanford-people-grid] .js-pager__items .pager__item .button:hover {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+
+@media only screen and (min-width: 0) {
+  .layout--section-person-header.centered-container {
+    padding-top: 11.2rem;
+    padding-bottom: 6.4rem;
+    padding-left: 8rem;
+  }
+}
+@media only screen and (min-width: 768px) {
+  .layout--section-person-header.centered-container {
+    padding-top: 12.6rem;
+    padding-bottom: 7.2rem;
+    padding-left: 9rem;
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .layout--section-person-header.centered-container {
+    padding-top: 13.3rem;
+    padding-bottom: 7.6rem;
+    padding-left: 9.5rem;
+  }
+}
+.layout--section-person-header.centered-container {
+  color: #ffffff;
+  margin: 0;
+}
+@media (max-width: 767px) {
+  .layout--section-person-header.centered-container .su-quote__media.flex-2-of-12 .field-media-image {
+    margin: unset;
+  }
+}
+.layout--section-person-header.centered-container .node-stanford-person-su-person-short-title {
+  display: none;
+  margin-top: 0;
+}
+
+.content .right-region .node-stanford-person-su-person-contact .block__title::before,
+.content .right-region .node-stanford-person-su-person-telephone .block__title::before,
+.content .right-region .node-stanford-person-su-person-location-name .block__title::before,
+.content .right-region .node-stanford-person-su-person-links .block__title::before {
+  color: #ffffff;
+}
+.content .right-region .node-stanford-person-su-person-links .su-person-links a:hover, .content .right-region .node-stanford-person-su-person-links .su-person-links a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.content .right-region .node-stanford-person-su-person-links .su-person-links a:hover::after, .content .right-region .node-stanford-person-su-person-links .su-person-links a:focus::after {
+  background-color: #ffffff;
+}
+.content .right-region .node-stanford-person-su-person-links .su-person-links a::after {
+  background-color: #ffbd54;
+}
+.content .su-person-content .su-link,
+.content .su-person-content .su-link--external,
+.content .su-person-content a {
+  color: #ffbd54;
+}
+.content .su-person-content .su-link::after,
+.content .su-person-content .su-link--external::after,
+.content .su-person-content a::after {
+  background-color: #ffbd54;
+}
+.content .su-person-content .su-link:hover, .content .su-person-content .su-link:focus,
+.content .su-person-content .su-link--external:hover,
+.content .su-person-content .su-link--external:focus,
+.content .su-person-content a:hover,
+.content .su-person-content a:focus {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.content .su-person-content .su-link:hover::after, .content .su-person-content .su-link:focus::after,
+.content .su-person-content .su-link--external:hover::after,
+.content .su-person-content .su-link--external:focus::after,
+.content .su-person-content a:hover::after,
+.content .su-person-content a:focus::after {
+  background-color: #ffffff;
+  fill: #ffffff;
+}
+.content .su-person-content .su-link:hover svg, .content .su-person-content .su-link:focus svg,
+.content .su-person-content .su-link--external:hover svg,
+.content .su-person-content .su-link--external:focus svg,
+.content .su-person-content a:hover svg,
+.content .su-person-content a:focus svg {
+  fill: #ffffff;
+}
+.content .su-person-content .su-link:hover svg:hover, .content .su-person-content .su-link:hover svg:focus, .content .su-person-content .su-link:focus svg:hover, .content .su-person-content .su-link:focus svg:focus,
+.content .su-person-content .su-link--external:hover svg:hover,
+.content .su-person-content .su-link--external:hover svg:focus,
+.content .su-person-content .su-link--external:focus svg:hover,
+.content .su-person-content .su-link--external:focus svg:focus,
+.content .su-person-content a:hover svg:hover,
+.content .su-person-content a:hover svg:focus,
+.content .su-person-content a:focus svg:hover,
+.content .su-person-content a:focus svg:focus {
+  fill: #ffffff;
+}
+.content .su-person-content .su-link svg,
+.content .su-person-content .su-link--external svg,
+.content .su-person-content a svg {
+  fill: #ffbd54;
+}
+.content .su-person-content .su-button {
+  color: #2e2d29;
+}
+.content .su-person-content .su-button.su-link--external::after {
+  background-color: #2e2d29;
+}
+.content .su-person-content .su-button:hover {
+  color: #ffffff;
+}
+.content .su-person-content .su-button:hover::after {
+  background-color: #ffffff;
+}
+.content .su-person-content .su-card {
+  color: #2e2d29;
+}
+.content .su-person-content .su-card .su-card__button {
+  color: #000;
+}
+.content .su-person-content .su-card .su-card__button:hover {
+  color: #ffffff;
+}
+.content .su-person-content .su-card .su-button {
+  color: #000;
+  text-decoration: none;
+}
+.content .su-person-content .su-card .su-button:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.content .su-person-content .su-card a {
+  color: #b1040e;
+  text-decoration: underline;
+}
+.content .su-person-content .su-card a:hover {
+  color: #2e2d29;
+}
+.content .su-person-content .su-card a.su-link--action {
+  text-decoration: none;
+}
+.content .su-person-content .su-card a.su-link--action:hover {
+  text-decoration: underline;
+}
+.content .su-person-content .layout--section-person-header {
+  color: #ffffff;
+}
+.content .su-person-content .su-person-affiliations .su-link {
+  background-color: #ff5c64;
+  color: #000;
+}
+.content .su-person-content .su-person-affiliations .su-link::after {
+  background-color: #000;
+}
+.content .su-person-content .su-person-affiliations .su-link:hover {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+.content .su-person-content .su-person-links a::after {
+  background-color: #ffffff;
+}
+.content .su-person-content .su-person-profile-link a {
+  background-color: #00ece9;
+  color: #000;
+}
+.content .su-person-content .su-person-profile-link a:hover {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+
+.publication .main-region .su-publication-cta .su-button {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+.publication .main-region .su-publication-cta .su-button::after, .publication .main-region .su-publication-cta .su-button::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+.publication .main-region .su-publication-cta .su-button:hover, .publication .main-region .su-publication-cta .su-button:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+.publication .main-region .su-publication-cta .su-button:hover::after, .publication .main-region .su-publication-cta .su-button:hover::before, .publication .main-region .su-publication-cta .su-button:focus::after, .publication .main-region .su-publication-cta .su-button:focus::before {
+  background-color: #ffffff;
+}
+.publication .main-region .su-publication-cta .su-button:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+.publication .main-region .su-publication-cta .su-button {
+  color: #000;
+  box-shadow: 0 3px 6px rgba(46, 45, 41, 0.1);
+}
+.publication .main-region .su-publication-cta .su-button:hover, .publication .main-region .su-publication-cta .su-button:focus {
+  cursor: pointer;
+}
+.publication .main-region .su-publication-cta .su-button {
+  background-color: #00ece9;
+  color: #000;
+}
+.publication .main-region .su-publication-cta .su-button.su-link--external::after {
+  background-color: #2e2d29;
+}
+.publication .main-region .su-publication-cta .su-button:hover {
+  color: #ffffff;
+}
+.publication .main-region .su-publication-cta .su-button:hover::after {
+  background-color: #ffffff;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external) {
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external)::after {
+    margin-right: 0.3em;
+    margin-bottom: 0;
+    margin-left: 0.4em;
+    height: 1.8rem;
+    width: 1.8rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+            mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+    background-color: #006cb8;
+  }
+  .publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external):hover::after, .publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external):focus::after {
+    background-color: #2e2d29;
+  }
+}
+.publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external) {
+  display: inline;
+  font-weight: 900;
+  margin: 0;
+  animation: none;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external)::after {
+  background-color: #2e2d29;
+  color: #2e2d29;
+  transform: none;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external):hover, .publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external):focus {
+  text-decoration-color: #2e2d29;
+  color: #2e2d29;
+  text-decoration: none;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external):hover::after, .publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external):focus::after {
+  transform: none;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a:not(.su-link--external)::after {
+  background-color: #2e2d29;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a.su-link--external {
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external::after {
+    height: 1.3rem;
+    width: 1.3rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+            mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+  }
+  .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:hover::after, .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:focus::after {
+    background-color: #2e2d29;
+  }
+  .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external::after {
+    margin-right: 0.3em;
+    margin-left: 0.4em;
+    background-color: #006cb8;
+    transition: transform 0.2s ease-in-out, -webkit-mask-image 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, mask-image 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, mask-image 0.2s ease-in-out, -webkit-mask-image 0.2s ease-in-out;
+  }
+  .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:hover::after, .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:focus::after {
+    transform: translate3d(0.15em, -0.15em, 0);
+  }
+}
+.publication .stanford-publications-related .su-card__contents h2 > a.su-link--external::after {
+  background-color: #2e2d29;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:hover, .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:focus {
+  text-decoration-color: #2e2d29;
+  color: #2e2d29;
+  text-decoration: none;
+}
+.publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:hover::after, .publication .stanford-publications-related .su-card__contents h2 > a.su-link--external:focus::after {
+  transform: none;
+}
+
+.stanford-publications.view a:not([class*=button]) {
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  display: inline;
+  font-weight: 900;
+  margin: 0;
+  animation: none;
+  color: #2e2d29;
+}
+.stanford-publications.view a:not([class*=button]):hover, .stanford-publications.view a:not([class*=button]):focus {
+  text-decoration-color: #2e2d29;
+  text-decoration: none;
+}
+.stanford-publications.view a:not([class*=button]):hover::after, .stanford-publications.view a:not([class*=button]):focus::after {
+  transform: none;
+}
+.stanford-publications.view a:not([class*=button])::after {
+  background-color: #2e2d29;
+}
+.stanford-publications.view a:not([class*=button]).su-link--external {
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .stanford-publications.view a:not([class*=button]).su-link--external::after {
+    height: 1.3rem;
+    width: 1.3rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+            mask: url("../../assets/decanter/arrow-up-right.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+  }
+  .stanford-publications.view a:not([class*=button]).su-link--external:hover::after, .stanford-publications.view a:not([class*=button]).su-link--external:focus::after {
+    background-color: #2e2d29;
+  }
+  .stanford-publications.view a:not([class*=button]).su-link--external::after {
+    margin-right: 0.3em;
+    margin-left: 0.4em;
+    background-color: #006cb8;
+  }
+}
+.stanford-publications.view a:not([class*=button]).su-link--external::after {
+  background-color: #2e2d29;
+}
+.stanford-publications.view > .more-link a {
+  background-color: #00ece9;
+  border-bottom: 0;
+  color: #000;
+}
+.stanford-publications.view > .more-link a:hover, .stanford-publications.view > .more-link a:focus, .stanford-publications.view > .more-link a:active {
+  background-color: #2e2d29;
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 0;
+}
+.stanford-publications.view .js-pager__items .pager__item .button {
+  padding: 1rem 2rem 1.15rem;
+  background-color: #b1040e;
+  color: #ffffff;
+}
+.stanford-publications.view .js-pager__items .pager__item .button::after, .stanford-publications.view .js-pager__items .pager__item .button::before {
+  background-color: #ffffff;
+  color: #b1040e;
+}
+.stanford-publications.view .js-pager__items .pager__item .button:hover, .stanford-publications.view .js-pager__items .pager__item .button:focus {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+.stanford-publications.view .js-pager__items .pager__item .button:hover::after, .stanford-publications.view .js-pager__items .pager__item .button:hover::before, .stanford-publications.view .js-pager__items .pager__item .button:focus::after, .stanford-publications.view .js-pager__items .pager__item .button:focus::before {
+  background-color: #ffffff;
+}
+.stanford-publications.view .js-pager__items .pager__item .button:focus {
+  box-shadow: 0 0 3px #53565a, 0 0 7px #53565a;
+}
+.stanford-publications.view .js-pager__items .pager__item .button {
+  border: 1px solid #C6C6C6;
+  box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.13), 0px 3px 6px rgba(0, 0, 0, 0.1);
+  background-color: #00ece9;
+  color: #000;
+}
+.stanford-publications.view .js-pager__items .pager__item .button:hover {
+  background-color: #2e2d29;
+  color: #ffffff;
+}
+
+.publications-terms--filtered {
+  max-width: 100vw;
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+.publications-terms--filtered h1 {
+  margin: 0 auto;
+}
+@media only screen and (min-width: 0) {
+  .publications-terms--filtered h1 {
+    max-width: calc(100% - 40px);
+    width: calc(100% - 40px);
+  }
+}
+@media only screen and (min-width: 576px) {
+  .publications-terms--filtered h1 {
+    max-width: calc(100% - 60px);
+    width: calc(100% - 60px);
+  }
+}
+@media only screen and (min-width: 768px) {
+  .publications-terms--filtered h1 {
+    max-width: calc(100% - 100px);
+    width: calc(100% - 100px);
+  }
+}
+@media only screen and (min-width: 992px) {
+  .publications-terms--filtered h1 {
+    max-width: calc(100% - 160px);
+    width: calc(100% - 160px);
+  }
+}
+@media only screen and (min-width: 1200px) {
+  .publications-terms--filtered h1 {
+    max-width: calc(100% - 200px);
+    width: calc(100% - 200px);
+  }
+}
+@media only screen and (min-width: 1500px) {
+  .publications-terms--filtered h1 {
+    max-width: 1500px;
+    width: calc(100% - 200px);
+  }
+}
+
+.block-soe-theme-config-pages-stanford-super-footer {
+  border-bottom: 1px solid #c0c0bf;
+}
+.block-soe-theme-config-pages-stanford-super-footer .flex-container {
+  align-items: baseline;
+}
+.block-soe-theme-config-pages-stanford-super-footer .su-super-footer__link a {
+  border: 0;
+  color: #000;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .block-soe-theme-config-pages-stanford-super-footer .su-super-footer__link a::after {
+    margin-right: 0.3em;
+    margin-left: 0.4em;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+            mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+    background-color: #00ece9;
+    width: 2rem;
+    height: 1.5rem;
+  }
+}
+.block-soe-theme-config-pages-stanford-super-footer .su-super-footer__link a:hover, .block-soe-theme-config-pages-stanford-super-footer .su-super-footer__link a:focus {
+  color: #ffffff;
+}
+.block-soe-theme-config-pages-stanford-super-footer .su-super-footer__link .su-super-footer__intranet a::after {
+  background-color: #000;
+}
+
+.ptype-stanford-entity .su-entity-item a:hover {
+  text-decoration: none;
+}
+.ptype-stanford-entity .stanford-event-series a {
+  text-decoration: underline;
+  text-decoration-color: #00ece9;
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .ptype-stanford-entity .stanford-event-series a::after {
+    margin-right: 0.3em;
+    margin-bottom: 0;
+    margin-left: 0.4em;
+    height: 1.8rem;
+    width: 1.8rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+            mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+    background-color: #006cb8;
+  }
+  .ptype-stanford-entity .stanford-event-series a:hover::after, .ptype-stanford-entity .stanford-event-series a:focus::after {
+    background-color: #2e2d29;
+  }
+}
+.ptype-stanford-entity .stanford-event-series a {
+  color: #2e2d29;
+}
+.ptype-stanford-entity .stanford-event-series a:hover {
+  text-decoration-color: #2e2d29;
+  color: #2e2d29;
+  text-decoration: none;
+}
+.ptype-stanford-entity .stanford-event-series a::after {
+  background-color: #2e2d29;
+}
+.ptype-stanford-entity .ds-entity--stanford-person a {
+  text-decoration: none;
+}
+@supports ((-webkit-mask-repeat: no-repeat) or (mask-repeat: no-repeat)) {
+  .ptype-stanford-entity .ds-entity--stanford-person a::after {
+    margin-right: 0.3em;
+    margin-bottom: 0;
+    margin-left: 0.4em;
+    height: 1.8rem;
+    width: 1.8rem;
+    display: inline-block;
+    content: "";
+    -webkit-mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+            mask: url("../../assets/svg/soe_arrow.svg") no-repeat 0 0;
+    -webkit-mask-size: contain;
+            mask-size: contain;
+    background-color: #006cb8;
+  }
+  .ptype-stanford-entity .ds-entity--stanford-person a:hover::after, .ptype-stanford-entity .ds-entity--stanford-person a:focus::after {
+    background-color: #2e2d29;
+  }
+}
+.ptype-stanford-entity .ds-entity--stanford-person a {
+  color: #2e2d29;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-decoration-color: #00ece9;
+}
+.ptype-stanford-entity .ds-entity--stanford-person a::after {
+  background-color: #2e2d29;
+}
+.ptype-stanford-entity .ds-entity--stanford-person a:hover, .ptype-stanford-entity .ds-entity--stanford-person a:focus {
+  text-decoration: underline;
+  text-decoration-color: #2e2d29;
+}

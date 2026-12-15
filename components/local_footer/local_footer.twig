@@ -1,0 +1,83 @@
+{#
+/**
+ * @file
+ * Local footer.
+ *
+ * Markup matches Decanter's local-footer and signup-form components.
+ */
+#}
+<div{{ attributes.addClass('su-local-footer') }}>
+  {% if lockup is not empty or weblogin_url is not empty or headercontent is not empty %}
+  <div class="su-local-footer__header">
+    {% if lockup is not empty %}
+      {{ include('soe_theme:lockup', lockup, with_context = false) }}
+    {% endif %}
+    {% if weblogin_url is not empty %}
+      <a href="{{ weblogin_url }}" class="su-link su-link--internal" rel="nofollow">
+        {{ weblogin_text|default('Web Login'|t) }}
+      </a>
+    {% endif %}
+    {{ headercontent }}
+  </div>
+  {% endif %}
+
+  <div class="su-local-footer__columns">
+    <div class="su-local-footer__cell1">
+      {% if address|render|striptags|trim is not empty %}
+      <h2 class="su-sr-only-element">{{ 'Address'|t }}</h2>
+      <address class="su-local-footer__address">
+        {{ address }}
+      </address>
+      {% endif %}
+      {% if action_links is not empty %}
+      <ul class="su-local-footer__action-links">
+        {{ action_links }}
+      </ul>
+      {% endif %}
+      {% if social_links is not empty %}
+      <ul class="su-local-footer__social-links">
+        {{ social_links }}
+      </ul>
+      {% endif %}
+      {{ cell1 }}
+    </div>
+
+    <div class="su-local-footer__cell2">
+      {% if primary_links is not empty %}
+      <nav aria-label="footer primary nav">
+        {% if primary_links_header is not empty %}
+        <h2 class="su-local-footer__list-heading">{{ primary_links_header }}</h2>
+        {% endif %}
+        <ul class="su-local-footer__primary-links">
+          {{ primary_links }}
+        </ul>
+      </nav>
+      {% endif %}
+      {% if secondary_links is not empty %}
+      <nav aria-label="footer secondary nav">
+        {% if secondary_links_header is not empty %}
+        <h2 class="su-local-footer__list-heading">{{ secondary_links_header }}</h2>
+        {% endif %}
+        <ul class="su-local-footer__secondary-links">
+          {{ secondary_links }}
+        </ul>
+      </nav>
+      {% endif %}
+      {{ cell2 }}
+    </div>
+
+    <div class="su-local-footer__cell3">
+      {% if signup_form_action is not empty %}
+        <div class="su-signup-form">
+          {{ signup_form_content }}
+          <form action="{{ signup_form_action|default('/') }}" method="{{ signup_form_method|default('post') }}">
+            <input type="email" id="signup-email" aria-label="{{ 'email address'|t }}" name="signup_email" placeholder="{{ signup_form_field_email_placeholder|default('email address'|t) }}" required />
+            {{ signup_form_fields }}
+            <input type="submit" id="signup-submit" name="submit" value="{{ signup_form_field_submit_value|default('Sign-up'|t) }}" />
+          </form>
+        </div>
+      {% endif %}
+      {{ cell3 }}
+    </div>
+  </div>
+</div>

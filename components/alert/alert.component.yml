@@ -1,0 +1,34 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Alert
+status: stable
+group: Messages
+description: >
+  Alert / status message. Its CSS and dismiss JavaScript stay in the global
+  library because .su-alert markup also comes from modules, config and WYSIWYG
+  content, so this component only provides markup.
+props:
+  type: object
+  properties:
+    modifier_class:
+      type: string
+      title: Modifier classes
+      examples: ['su-alert--info su-alert--text-light', su-alert--warning, su-alert--error, su-alert--success]
+    alert_dismiss:
+      type: boolean
+      title: Dismissible
+      default: false
+    alert_dismiss_text:
+      type: string
+      title: Dismiss text
+      default: Dismiss
+slots:
+  alert_icon:
+    title: Icon
+  alert_label:
+    title: Label
+  alert_header:
+    title: Heading
+  alert_text:
+    title: Text
+  alert_footer:
+    title: Footer

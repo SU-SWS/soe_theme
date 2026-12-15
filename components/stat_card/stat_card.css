@@ -1,0 +1,47 @@
+/* stylelint-disable order/properties-alphabetical-order */
+/* stylelint-enable */
+.su-stat-card .stat-card-headline h2,
+.su-stat-card .stat-card-headline h3,
+.su-stat-card .stat-card-headline h4,
+.su-stat-card .stat-card-headline h5 {
+  font-weight: 900;
+}
+.su-stat-card .stat-card-stat {
+  font-weight: 900;
+}
+
+.stat-icon-d18100 .stat-card-icon {
+  color: #d18100;
+}
+
+.stat-icon-ff525c .stat-card-icon {
+  color: #ff5c64;
+}
+
+.stat-icon-009e9b .stat-card-icon {
+  color: #009e9b;
+}
+
+.stat-stat-d18100 .stat-card-stat {
+  color: #d18100;
+}
+
+.stat-stat-ff525c .stat-card-stat {
+  color: #ff5c64;
+}
+
+.stat-stat-009e9b .stat-card-stat {
+  color: #009e9b;
+}
+
+.stat-bg-ffbd54 .su-stat-card {
+  background: #ffbd54;
+}
+
+.stat-bg-ff525c .su-stat-card {
+  background: #ff5c64;
+}
+
+.stat-bg-00ece9 .su-stat-card {
+  background: #00ece9;
+}

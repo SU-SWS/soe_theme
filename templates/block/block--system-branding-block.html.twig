@@ -1,0 +1,41 @@
+{#
+/**
+ * @file
+ * Site branding block, rendered as the lockup component.
+ *
+ * Available variables:
+ * - site_logo: Logo URL from Appearance settings.
+ * - site_name: Site name.
+ * - site_slogan: Site slogan.
+ * - lockup: Lockup theme settings (option, line1-line5).
+ * - use_logo: TRUE when the theme's default logo is in use.
+ *
+ * @see soe_theme_preprocess_block__system_branding_block()
+ */
+#}
+{% set option = lockup.option|default('a') %}
+
+{# Line 1 defaults to the site name, except on options O, S and T. #}
+{% set line1 = option not in ['o', 's', 't'] ? content.site_name : null %}
+{% if lockup.line1 is not empty %}
+  {% set line1 = lockup.line1 %}
+{% endif %}
+
+{# Line 2 defaults to the site slogan. #}
+{% set line2 = lockup.line2 is not empty ? lockup.line2 : site_slogan %}
+
+{# A custom logo replaces the Stanford wordmark. #}
+{% set custom_logo = site_logo|render|striptags|trim is not empty and use_logo == false %}
+
+{{ include('soe_theme:lockup', {
+  attributes: attributes|without('class'),
+  modifier_class: 'su-lockup--option-' ~ option,
+  link: url('<front>')|render ~ '',
+  logo_url: custom_logo ? site_logo : null,
+  logo_alt: site_name,
+  line1: line1,
+  line2: line2,
+  line3: lockup.line3,
+  line4: lockup.line4,
+  line5: lockup.line5,
+}, with_context = false) }}

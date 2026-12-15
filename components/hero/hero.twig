@@ -1,0 +1,56 @@
+{#
+/**
+ * @file
+ * Hero.
+ *
+ * Markup matches Decanter's hero component with jumpstart_ui's card glue
+ * (a CTA label suppresses the button).
+ */
+#}
+{% set button_label = hero_cta_label is not empty ? null : hero_button_label %}
+<div{{ attributes.addClass('su-hero', modifier_class) }}>
+  {% if hero_media is not empty or hero_image is not empty %}
+  <div class="su-hero__media">
+    {% if 'su-hero--youtube' in modifier_class %}
+      {{ hero_media }}
+    {% else %}
+      {{ hero_image }}
+    {% endif %}
+  </div>
+  {% endif %}
+
+  {%- if hero_super_headline is not empty or hero_headline is not empty or hero_body is not empty or hero_link is not empty -%}
+    <{{ hero_headline is not empty ? 'article' : 'div' }} class="su-card su-hero__card">
+      <div class="su-card__contents">
+        {%- if hero_super_headline is not empty %}
+          <div class="su-card__superhead">{{ hero_super_headline }}</div>
+        {% endif -%}
+        {%- if hero_headline is not empty %}
+          <{{ card_headline_tag|default('h2') }}{{ card_headline_attributes }}>
+            {{- hero_headline -}}
+          </{{ card_headline_tag|default('h2') }}>
+        {% endif -%}
+        {{ hero_body }}
+        {%- if hero_cta_label is not empty %}
+          <a{{ hero_cta_attributes }} href="{{ hero_link }}" class="su-link su-card__link su-link--action">
+            {{ hero_cta_label }}
+          </a>
+        {% endif -%}
+        {%- if button_label is not empty %}
+          <div class="su-card__button">
+            <a{{ hero_cta_attributes }} href="{{ hero_link }}" class="su-link su-button">
+              {{ button_label }}
+            </a>
+          </div>
+        {% endif -%}
+      </div>
+    </{{ hero_headline is not empty ? 'article' : 'div' }}>
+  {%- endif -%}
+  {%- if hero_content is not empty -%}
+  <div class="su-hero__content">
+    <div class="su-hero__content-inner">
+      {{ hero_content }}
+    </div>
+  </div>
+  {%- endif -%}
+</div>

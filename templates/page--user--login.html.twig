@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * User login page: no navigation or search.
+ */
+#}
+{% extends "page.html.twig" %}
+
+{%- block block_header -%}
+  {%- if page.header -%}
+    {{ include('soe_theme:masthead', { minimal: true, header: page.header }, with_context = false) }}
+  {%- endif -%}
+{%- endblock -%}
+
+{% block block_footer %}
+<footer id="footer">
+  {{ include('soe_theme:global_footer', {}, with_context = false) }}
+</footer>
+{% endblock %}

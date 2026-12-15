@@ -1,0 +1,29 @@
+@charset 'UTF-8';
+//
+// Theme
+//
+// Look-and-feel: Stanford base theme layer, then the SOE brand layer.
+// Compiled to dist/css/theme.css by `npm run build`.
+//
+@import 'init';
+
+@import
+  'theme/menu/local-tasks',
+  'theme/back_to_top';
+
+// SOE brand layer.
+@import 'soe/overrides';
+@import 'soe/base/links';
+@import
+  'soe/theme/background-classes',
+  'soe/theme/button',
+  'soe/theme/cta-list',
+  'soe/theme/events',
+  'soe/theme/hero-banner',
+  'soe/theme/image-cta',
+  'soe/theme/news',
+  'soe/theme/news-spotlight',
+  'soe/theme/people',
+  'soe/theme/publications',
+  'soe/theme/super-footer',
+  'soe/theme/teasers';

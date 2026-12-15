@@ -1,0 +1,57 @@
+{#
+/**
+ * @file
+ * Main navigation.
+ *
+ * Adds su-multi-menu--dropdowns through `attributes` when the
+ * nav_dropdown_enabled theme setting is on (see soe_theme_preprocess_menu()).
+ */
+#}
+{% import _self as menus %}
+
+{% macro nav_menu(items, menu_level, class_prefix) %}
+  {% import _self as menus %}
+  <ul class="{{ class_prefix }}__menu {{ class_prefix }}__menu-lv{{ menu_level }}">
+  {% for item in items %}
+    {% set link_attributes = item.attributes.addClass(class_prefix ~ '__link').setAttribute('href', item.url|render) %}
+    {% if item.url.options.attributes.title is not empty %}
+      {% set link_attributes = link_attributes.setAttribute('data-toggle', 'tooltip').setAttribute('title', item.url.options.attributes.title) %}
+    {% endif %}
+
+    {% set list_attributes = create_attribute().addClass(class_prefix ~ '__item') %}
+    {% if item.below is not empty %}
+      {% set list_attributes = list_attributes.addClass(class_prefix ~ '__item--parent') %}
+    {% endif %}
+    {% if item.in_active_trail == true %}
+      {% set list_attributes = list_attributes.addClass(class_prefix ~ '__item--active-trail') %}
+    {% endif %}
+    {% if item.is_active == true %}
+      {% set list_attributes = list_attributes.addClass(class_prefix ~ '__item--current') %}
+      {% set link_attributes = link_attributes.setAttribute('aria-current', 'true') %}
+    {% endif %}
+
+    <li{{ list_attributes }}>
+      <a{{ link_attributes }}>
+        <span class="su-multi-menu__link-text-wrapper">{{ item.title }}</span>
+        {% if item.unpublished %}
+          <div class="unpublished-indicator">{{ 'Unpublished Page'|t }}</div>
+        {% endif %}
+      </a>
+      {% if item.below %}
+        {{ menus.nav_menu(item.below, menu_level + 1, class_prefix) }}
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+{% endmacro %}
+
+<nav{{ attributes.addClass('su-multi-menu', 'su-multi-menu--buttons', 'su-multi-menu--right', 'no-js').setAttribute('aria-label', aria_label|default('main menu')) }}>
+  <button class="su-multi-menu__nav-toggle su-multi-menu__nav-toggle--right {{ toggle_modifier_class }}" aria-expanded="false">{{ toggle_text|default('Menu'|t) }}</button>
+  {% apply spaceless %}
+  {% if items is iterable %}
+    {{ menus.nav_menu(items, 1, 'su-multi-menu') }}
+  {% else %}
+    {{ items }}
+  {% endif %}
+  {% endapply %}
+</nav>

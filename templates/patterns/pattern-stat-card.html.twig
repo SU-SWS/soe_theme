@@ -1,0 +1,21 @@
+{#
+/**
+ * @file
+ * Override of the jumpstart_ui "stat_card" pattern (ui_patterns 1.x, used by
+ * stanford_profile_helper 10.x). Renders the soe_theme:stat_card component so the
+ * component's CSS and JS load with it.
+ *
+ * When SOE moves to stanford_profile_helper 11.x, jumpstart_ui ships SDCs
+ * instead of patterns and this template stops being used.
+ */
+#}
+{{ include('soe_theme:stat_card', {
+  attributes: attributes,
+  card_image: card_image,
+  card_icon: card_icon,
+  card_super_headline: card_super_headline,
+  card_stat: card_stat,
+  card_headline: card_headline,
+  card_body: card_body,
+  card_link: card_link,
+}, with_context = false) }}

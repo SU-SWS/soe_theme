@@ -1,0 +1,57 @@
+/* stylelint-disable order/properties-alphabetical-order */
+/* stylelint-enable */
+.su-site-search {
+  position: relative;
+}
+
+.su-site-search__input {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 0.6rem 2rem;
+  display: inline-block;
+  height: 4rem;
+  max-width: 100%;
+  border-radius: 3rem;
+  font-size: 1.6rem;
+}
+.su-site-search__input::-moz-placeholder {
+  color: #2e2d29;
+  opacity: 1;
+}
+.su-site-search__input::placeholder {
+  color: #2e2d29;
+  opacity: 1;
+}
+
+.su-site-search__sr-label {
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(100%);
+  height: 1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.su-site-search__submit {
+  padding: 0;
+  margin-top: 0;
+  margin-right: 0;
+  margin-bottom: 0;
+  background: url("../../assets/decanter/icon-search.svg") no-repeat 0 0;
+  opacity: 0.6;
+  position: absolute;
+  top: 1.1rem;
+  right: 1.2rem;
+  width: 24px;
+  height: 25px;
+}
+.su-site-search__submit:hover, .su-site-search__submit:active, .su-site-search__submit:focus {
+  background-color: transparent;
+  opacity: 1;
+}
+.su-site-search__submit:active, .su-site-search__submit:focus {
+  box-shadow: none;
+}

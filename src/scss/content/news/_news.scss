@@ -1,0 +1,14 @@
+@charset 'UTF-8';
+
+.su-news-vertical-teaser {
+  img {
+    aspect-ratio: 2/1;
+    object-fit: cover;
+  }
+
+  .news-spotlight & {
+    img {
+      aspect-ratio: 1/1;
+    }
+  }
+}

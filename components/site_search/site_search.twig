@@ -1,0 +1,18 @@
+{#
+/**
+ * @file
+ * Site search.
+ *
+ * Markup matches Decanter's site-search component.
+ */
+#}
+{% set name = search_input_name|default('search-field') %}
+{% set input_id = search_input_id|default(name) %}
+<div{{ attributes.addClass('su-site-search', modifier_class).setAttribute('role', 'search') }}>
+  <form action="{{ action }}" method="{{ method|default('get') }}" accept-charset="UTF-8">
+    <label class="su-site-search__sr-label" for="{{ name }}">{{ search_label|default('Search this site'|t) }}</label>
+    <input type="text" id="{{ input_id }}" name="{{ name }}" class="su-site-search__input" placeholder="{{ placeholder|default('Search this site'|t) }}" maxlength="128">
+    <button type="submit" name="search" class="su-site-search__submit su-sr-only-text">{{ search_button_text|default('Submit Search'|t) }}</button>
+    {{- additional_fields -}}
+  </form>
+</div>

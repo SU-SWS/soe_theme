@@ -1,0 +1,72 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Local footer
+status: stable
+group: Global
+description: >
+  Site local footer: lockup or custom logo, web login link, address, action and
+  social links, two link lists and an optional signup form. Rendered by the
+  pattern-localfooter.html.twig override of the jumpstart_ui localfooter
+  pattern, which does the field-to-list conversion before including this.
+  Text values are slots rather than string props because they arrive as
+  render arrays from the pattern's fields.
+props:
+  type: object
+  properties:
+    lockup:
+      type: object
+      title: Lockup options
+      description: >
+        Passed to soe_theme:lockup (modifier_class, link, logo_url, logo_alt,
+        line1-line5). Leave empty to hide the footer header unless web login or
+        header content is set.
+slots:
+  weblogin_url:
+    title: Web login URL
+  weblogin_text:
+    title: Web login link text
+  primary_links_header:
+    title: Primary links heading
+  secondary_links_header:
+    title: Secondary links heading
+  signup_form_action:
+    title: Signup form action
+    description: >
+      The signup form only renders when this is set. Field names and ids are
+      fixed (signup_email / submit), as they were in Decanter.
+  signup_form_method:
+    title: Signup form method
+  signup_form_field_email_placeholder:
+    title: Signup email placeholder
+  signup_form_field_submit_value:
+    title: Signup submit label
+  headercontent:
+    title: Header content
+    description: Extra content beside the lockup (e.g. the Stanford Medicine logo).
+  address:
+    title: Address
+  action_links:
+    title: Action links
+    description: <li> items.
+  social_links:
+    title: Social links
+    description: <li> items.
+  primary_links:
+    title: Primary links
+    description: <li> items.
+  secondary_links:
+    title: Secondary links
+    description: <li> items.
+  signup_form_content:
+    title: Signup form intro
+  signup_form_fields:
+    title: Extra signup form fields
+  cell1:
+    title: Extra cell 1 content
+  cell2:
+    title: Extra cell 2 content
+  cell3:
+    title: Extra cell 3 content
+libraryOverrides:
+  css:
+    theme:
+      local_footer.css: {}

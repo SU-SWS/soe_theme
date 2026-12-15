@@ -1,0 +1,23 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Logo
+status: stable
+group: Global
+description: Stanford University logo, used by the global footer.
+props:
+  type: object
+  properties:
+    href:
+      type: string
+      title: Link
+      default: https://www.stanford.edu
+    logo_text:
+      type: string
+      title: Logo text
+      description: HTML allowed. Defaults to "Stanford<br>University".
+    modifier_class:
+      type: string
+      title: Modifier class
+libraryOverrides:
+  css:
+    theme:
+      logo.css: {}

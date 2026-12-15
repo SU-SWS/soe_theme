@@ -1,0 +1,17 @@
+@charset 'UTF-8';
+//
+// Shared setup for every stylesheet in the theme, both global and component.
+// It outputs no CSS, only variables, functions and mixins.
+//
+// Decanter is a build-time dependency only (npm devDependency). Nothing at
+// runtime depends on Decanter or stanford_basic.
+//
+@import 'config/paths';
+@import 'decanter/core/src/scss/decanter-no-markup';
+@import 'utilities/functions/index';
+@import 'utilities/mixins/index';
+@import 'utilities/variables/index';
+// Mixins before colors: the mixins file redefines a few colors and soe_basic
+// let utilities/variables/_colors.scss win.
+@import 'soe/utilities/mixins/index';
+@import 'soe/utilities/variables/colors';

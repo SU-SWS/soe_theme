@@ -1,0 +1,14 @@
+@charset 'UTF-8';
+//
+// Masthead
+//
+// Site header shell: brand bar, help, header/search/menu regions.
+// Compiled to masthead.css next to this file by `npm run build`.
+//
+@import '../../src/scss/init';
+
+// Decanter base styles.
+@import 'decanter/core/src/scss/components/masthead/index';
+
+// Theme overrides (formerly stanford_basic, then SOE).
+@import 'masthead.basic';

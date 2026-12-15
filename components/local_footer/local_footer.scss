@@ -1,0 +1,17 @@
+@charset 'UTF-8';
+//
+// Local footer
+//
+// Site local footer with lockup, links and signup form.
+// Compiled to local_footer.css next to this file by `npm run build`.
+//
+@import '../../src/scss/init';
+
+// Decanter base styles.
+@import 'decanter/core/src/scss/components/local-footer/index';
+@import 'decanter/core/src/scss/components/signup-form/index';
+
+// Theme overrides (formerly stanford_basic, then SOE).
+@import 'local-footer.basic';
+@import '../../src/scss/soe/overrides';
+@import 'local-footer.soe';

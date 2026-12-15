@@ -1,0 +1,8 @@
+@charset 'UTF-8';
+//
+// SOE overrides of Decanter variables.
+//
+// Import this right before SOE partials only. Stanford base partials must keep
+// Decanter's defaults, as they did when they were compiled in stanford_basic.
+//
+$su-font-bold: $su-font-black;

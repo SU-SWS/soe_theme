@@ -1,0 +1,39 @@
+{#
+/**
+ * @file
+ * Status messages, rendered with the alert component.
+ *
+ * Available variables:
+ * - message_list: List of messages to be displayed, grouped by type.
+ * - status_headings: List of all status types.
+ */
+#}
+{% set icons = {
+  'su-alert--error': 'su-fas fa-exclamation-triangle',
+  'su-alert--success': 'su-fas fa-check-circle',
+  'su-alert--warning': 'su-fas fa-exclamation-circle',
+  'su-alert--info': 'su-fas fa-info-circle',
+} %}
+{% for type, messages in message_list %}
+  {% set type_class = type == 'status' ? 'su-alert--info' : 'su-alert--' ~ type %}
+  {% set classes = [type_class] %}
+  {% if type in ['status', 'error', 'success'] %}
+    {% set classes = classes|merge(['su-alert--text-light']) %}
+  {% endif %}
+  {% set alert_icon %}<i class="{{ icons[type_class]|default('su-fas fa-bell') }}"></i>{% endset %}
+
+  {% if status_headings[type] %}
+    <h2 class="visually-hidden">{{ status_headings[type] }}</h2>
+  {% endif %}
+
+  {% for message in messages %}
+    {{ include('soe_theme:alert', {
+      attributes: create_attribute({'role': 'alert'}),
+      modifier_class: classes|join(' '),
+      alert_label: type,
+      alert_text: message,
+      alert_icon: alert_icon,
+      alert_dismiss: true,
+    }, with_context = false) }}
+  {% endfor %}
+{% endfor %}

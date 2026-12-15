@@ -1,0 +1,15 @@
+@charset 'UTF-8';
+//
+// Secondary navigation
+//
+// Sidebar navigation for menus and books.
+// Compiled to secondary_nav.css next to this file by `npm run build`.
+//
+@import '../../src/scss/init';
+
+// Decanter base styles.
+@import 'decanter/core/src/scss/components/secondary-nav/index';
+
+// Theme overrides (formerly stanford_basic, then SOE).
+@import 'secondary-nav.basic';
+@import 'secondary-nav.light';

@@ -1,0 +1,49 @@
+{#
+/**
+ * @file
+ * Main page template.
+ *
+ * The masthead and global footer are single directory components
+ * (components/masthead, components/global_footer).
+ *
+ * Available variables:
+ * - page: The content regions for this page.
+ * - brand_bar_variant: Brand bar modifier class (soe_theme_preprocess_page()).
+ * - global_footer_variant: Global footer modifier class.
+ *
+ * @see template_preprocess_page()
+ */
+#}
+
+{# Masthead Section. #}
+{%- block block_header -%}
+  {%- if page.header or page.search or page.menu -%}
+    {{ include('soe_theme:masthead', {
+      brand_bar_variant: brand_bar_variant|default(''),
+      help: page.help,
+      header: page.header,
+      search: page.search,
+      menu: page.menu,
+    }, with_context = false) }}
+  {%- endif -%}
+{%- endblock -%}
+
+{# Main Page Content Section #}
+<main class="page-content" id="page-content">
+  {%- block block_main -%}
+    {{ page.content }}
+  {%- endblock -%}
+
+  <button id="back-to-top">
+    <span class="fas fa-chevron-up"></span>
+    {{ 'Back to Top'|t }}
+  </button>
+</main>
+
+{# Footer Section #}
+{%- block block_footer -%}
+  <footer id="footer" data-nosnippet>
+    {{ page.footer }}
+    {{ include('soe_theme:global_footer', { modifier_class: global_footer_variant|default('') }, with_context = false) }}
+  </footer>
+{%- endblock -%}

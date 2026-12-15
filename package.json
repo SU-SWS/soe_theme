@@ -1,0 +1,22 @@
+{
+  "name": "soe_theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Stanford School of Engineering Drupal theme (no stanford_basic base theme).",
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:css": "node scripts/build.mjs --only=css",
+    "build:js": "node scripts/build.mjs --only=js",
+    "watch": "node scripts/build.mjs --watch"
+  },
+  "devDependencies": {
+    "@fortawesome/fontawesome-free": "5.15.4",
+    "autoprefixer": "^10.4.21",
+    "decanter": "6.3.3",
+    "esbuild": "^0.25.0",
+    "postcss": "^8.5.6",
+    "sass": "^1.93.3"
+  }
+}

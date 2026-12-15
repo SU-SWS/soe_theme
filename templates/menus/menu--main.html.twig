@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * Main menu, rendered as the main navigation component.
+ *
+ * @see soe_theme_preprocess_menu()
+ */
+#}
+{{ include('soe_theme:main_nav', {
+  attributes: attributes,
+  items: items,
+  toggle_text: 'Menu'|t,
+}, with_context = false) }}

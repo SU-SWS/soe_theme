@@ -1,0 +1,15 @@
+@charset 'UTF-8';
+//
+// Lockup
+//
+// Stanford identity lockup (header branding and local footer).
+// Compiled to lockup.css next to this file by `npm run build`.
+//
+@import '../../src/scss/init';
+
+// Decanter base styles.
+@import 'decanter/core/src/scss/components/lockup/index';
+
+// Theme overrides (formerly stanford_basic, then SOE).
+@import 'lockup.basic';
+@import 'lockup.soe';

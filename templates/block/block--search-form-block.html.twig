@@ -1,0 +1,15 @@
+{#
+/**
+ * @file
+ * Core search form block, rendered as the site search component.
+ */
+#}
+{{ include('soe_theme:site_search', {
+  attributes: attributes|without('class', 'role'),
+  modifier_class: attributes.class|join(' '),
+  action: content['#action'],
+  method: 'get',
+  search_label: 'Search this site'|t,
+  placeholder: 'Search this site'|t,
+  search_input_name: 'keys',
+}, with_context = false) }}

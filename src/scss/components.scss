@@ -1,0 +1,22 @@
+@charset 'UTF-8';
+//
+// Components
+//
+// Global component styles. Components rendered by the theme's own markup live
+// in components/<name>/ as single directory components instead.
+// Compiled to dist/css/components.css by `npm run build`.
+//
+@import 'init';
+
+@import
+  'components/all/link--pager',
+  'components/all/vertical-spacing',
+  'components/alert/alert--info',
+  'components/filter-menu/filter-menu',
+  'components/link/link--action',
+  'components/paragraphs/paragraph--people',
+  'components/stanford-page/page-title',
+  'components/wysiwyg/line_length',
+  'components/wysiwyg/media',
+  'components/spacer/spacer',
+  'components/accordion-list/accrdion-list';

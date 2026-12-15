@@ -1,0 +1,55 @@
+@charset "UTF-8";
+
+// SOE link rules. These used to live in utilities/mixins/_links.scss, so
+// soe_basic emitted them at the top of both its base.css and theme.css. They
+// are imported in the same two places here.
+
+// SU link-action should be red
+.su-link--action {
+  color: $su-color-bright-red;
+
+  &::after {
+    background-color: $su-color-bright-red;
+  }
+}
+
+// External action links
+a {
+  &.su-link--external {
+    text-decoration: inherit;
+  }
+}
+
+// Links have hover underline by default.
+.su-link {
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.stanford-image-cta {
+  [data-extlink] {
+    &::after {
+      display: none;
+    }
+  }
+}
+
+.su-local-footer {
+  .mailto {
+    text-decoration: none;
+
+    svg {
+      fill: $su-color-bright-red;
+    }
+
+    &:hover,
+    &:focus {
+      text-decoration: underline;
+
+      svg {
+        fill: $su-color-black;
+      }
+    }
+  }
+}

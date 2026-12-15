@@ -1,0 +1,89 @@
+# SOE Theme libraries.
+#
+# Global CSS/JS lives here. Header, navigation, footer, hero and stat card
+# styles and scripts live with their single directory components in
+# components/<name>/ and load only when the component renders.
+#
+# CSS weights keep the cascade order the site had as stanford_basic +
+# soe_basic: Decanter/base styles, layout, components, SOE base typography,
+# state, then the theme layer.
+
+global:
+  css:
+    base:
+      dist/css/base.css: { weight: 100 }
+      # soe_basic loaded its base.css at weight 200, which put it just after
+      # the component CSS. 201 keeps that position.
+      dist/css/soe-base.css: { weight: 201 }
+    layout:
+      dist/css/layout.css: {}
+    component:
+      dist/css/components.css: {}
+    state:
+      dist/css/state.css: {}
+    theme:
+      dist/css/theme.css: {}
+      dist/css/print.css: { media: print }
+  js:
+    dist/js/global.js: { scope: footer }
+  dependencies:
+    - core/drupal
+    - core/drupalSettings
+    - core/jquery
+    - core/once
+    - soe_theme/fontawesome
+
+# Logged-in users (contextual links, admin menu tweaks).
+admin:
+  css:
+    base:
+      dist/css/admin.css: {}
+
+user_login:
+  css:
+    base:
+      dist/css/user-login.css: {}
+
+search-page:
+  css:
+    theme:
+      dist/css/search-page.css: {}
+
+content.stanford_policy:
+  css:
+    theme:
+      dist/css/content-policy.css: {}
+
+content.stanford_news:
+  css:
+    theme:
+      dist/css/content-news.css: {}
+
+# Removed in soe_theme_library_info_alter() when the fontawesome module
+# provides Font Awesome instead.
+fontawesome:
+  version: 5.15.4
+  remote: https://use.fontawesome.com/releases/v5.15.4/css/all.css
+  license:
+    name: FontAwesome
+    url: http://fontawesome.io/license/
+  css:
+    base:
+      //use.fontawesome.com/releases/v5.15.4/css/all.css: { type: external }
+
+# React main menu island, used when "Use new menu" is on in site settings.
+decoupled_menu:
+  js:
+    decoupled-menu/dist/islands/main-menu.island.js: { minified: true }
+  dependencies:
+    - core/drupalSettings
+
+# Algolia search results island.
+algolia-search:
+  css:
+    theme:
+      dist/css/search-page.css: {}
+  js:
+    algolia-search/dist/islands/algolia-search.island.js: { minified: true }
+  dependencies:
+    - core/drupalSettings

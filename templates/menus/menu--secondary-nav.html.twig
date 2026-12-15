@@ -1,0 +1,11 @@
+{#
+/**
+ * @file
+ * Secondary navigation menu, rendered as the secondary navigation component.
+ */
+#}
+{{ include('soe_theme:secondary_nav', {
+  attributes: attributes,
+  items: items,
+  aria_label: aria_label|default('secondary navigation'),
+}, with_context = false) }}

@@ -1,0 +1,23 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Secondary navigation
+status: stable
+group: Navigation
+description: >
+  Sidebar navigation for menus and book outlines. Shows the first level plus
+  the active trail. Rendered by menu--secondary-nav.html.twig and
+  book-tree--secondary-nav.html.twig.
+props:
+  type: object
+  properties:
+    items:
+      type: [array, object]
+      title: Menu items
+      description: Menu or book tree items.
+    aria_label:
+      type: string
+      title: Navigation label
+      default: secondary navigation
+libraryOverrides:
+  css:
+    theme:
+      secondary_nav.css: {}

@@ -1,0 +1,46 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Lockup
+status: stable
+group: Global
+description: >
+  Stanford identity lockup. Used by the header branding block and the local
+  footer. Shows the Stanford wordmark, or a custom logo image when logo_url is
+  set.
+props:
+  type: object
+  properties:
+    modifier_class:
+      type: string
+      title: Option class
+      description: Lockup layout, e.g. su-lockup--option-a. su-lockup--option-none shows the logo only.
+      examples: [su-lockup--option-a, su-lockup--option-none]
+    link:
+      type: string
+      title: Link URL
+      description: Wraps the lockup in a link when set (usually the front page).
+    logo_url:
+      type: string
+      title: Custom logo URL
+      description: Replaces the Stanford wordmark with this image.
+slots:
+  logo_alt:
+    title: Custom logo alt text
+  line1:
+    title: Line 1
+    description: Site title.
+  line2:
+    title: Line 2
+    description: Secondary title.
+  line3:
+    title: Line 3
+    description: Tertiary title.
+  line4:
+    title: Line 4
+    description: Organization name, shown next to the wordmark or logo.
+  line5:
+    title: Line 5
+    description: Full-width last line.
+libraryOverrides:
+  css:
+    theme:
+      lockup.css: {}

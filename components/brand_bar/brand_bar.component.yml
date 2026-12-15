@@ -1,0 +1,17 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Brand bar
+status: stable
+group: Global
+description: Stanford University brand bar shown above the site header.
+props:
+  type: object
+  properties:
+    modifier_class:
+      type: string
+      title: Modifier class
+      description: Variant class from the brand_bar_variant theme setting.
+      examples: [su-brand-bar--default, su-brand-bar--dark, su-brand-bar--white]
+libraryOverrides:
+  css:
+    theme:
+      brand_bar.css: {}

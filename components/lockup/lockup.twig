@@ -1,0 +1,56 @@
+{#
+/**
+ * @file
+ * Identity lockup.
+ *
+ * Markup matches Decanter's lockup component, with stanford_basic's custom
+ * logo support built in instead of being a Twig block override.
+ */
+#}
+{% set logo_only = 'su-lockup--option-none' in modifier_class %}
+{% if logo_only %}
+  {% set line1, line2, line3, line4, line5 = null, null, null, null, null %}
+{% endif %}
+<div{{ attributes.addClass('su-lockup', modifier_class) }}>
+  {% if link is not empty %}
+  <a href="{{ link }}">
+  {% endif %}
+  <div class="su-lockup__cell1">
+    {% if logo_url is not empty %}
+      <div class="su-lockup__logo-wrapper">
+        <img src="{{ logo_url }}" alt="{{ logo_alt }}" class="su-lockup__custom-logo" />
+        {% if line4 is not empty %}
+          <span class="su-lockup__line4">{{ line4 }}</span>
+        {% endif %}
+      </div>
+    {% else %}
+      <div class="su-lockup__wordmark-wrapper">
+        <span class="su-lockup__wordmark">Stanford</span>
+        {% if line4 is not empty %}
+          <span class="su-lockup__line4">{{ line4 }}</span>
+        {% endif %}
+      </div>
+    {% endif %}
+  </div>
+
+  {% if line1 is not empty or line2 is not empty or line3 is not empty %}
+  <div class="su-lockup__cell2">
+    {% if line1 is not empty %}
+    <span class="su-lockup__line1">{{ line1 }}</span>
+    {% endif %}
+    {% if line2 is not empty %}
+    <span class="su-lockup__line2">{{ line2 }}</span>
+    {% endif %}
+    {% if line3 is not empty %}
+    <span class="su-lockup__line3">{{ line3 }}</span>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  {% if line5 is not empty %}
+    <div class="su-lockup__line5">{{- line5 -}}</div>
+  {% endif %}
+  {% if link is not empty %}
+  </a>
+  {% endif %}
+</div>

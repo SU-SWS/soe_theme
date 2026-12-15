@@ -1,0 +1,13 @@
+{#
+/**
+ * @file
+ * Book outline, rendered as the secondary navigation component.
+ *
+ * @see soe_theme_theme_suggestions_book_tree_alter()
+ */
+#}
+{{ include('soe_theme:secondary_nav', {
+  attributes: attributes,
+  items: items,
+  aria_label: aria_label|default('secondary navigation'),
+}, with_context = false) }}

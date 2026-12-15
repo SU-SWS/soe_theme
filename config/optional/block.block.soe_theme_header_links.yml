@@ -1,0 +1,21 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - config_pages
+  theme:
+    - soe_theme
+id: soe_theme_header_links
+theme: soe_theme
+region: search
+weight: -5
+provider: null
+plugin: config_pages_block
+settings:
+  id: config_pages_block
+  label: 'Site Header Links'
+  label_display: '0'
+  provider: config_pages
+  config_page_type: stanford_basic_site_settings
+  config_page_view_mode: site_settings_header
+visibility: {  }

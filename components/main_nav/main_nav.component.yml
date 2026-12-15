@@ -1,0 +1,31 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Main navigation
+status: stable
+group: Navigation
+description: >
+  Responsive multi-level main menu (su-multi-menu) with a mobile toggle and
+  keyboard support. Rendered by menu--main.html.twig.
+props:
+  type: object
+  properties:
+    items:
+      type: [array, object]
+      title: Menu items
+      description: Menu items from template_preprocess_menu(), already processed by soe_theme_preprocess_menu().
+    toggle_text:
+      type: string
+      title: Mobile toggle text
+      default: Menu
+    toggle_modifier_class:
+      type: string
+      title: Toggle modifier class
+    aria_label:
+      type: string
+      title: Navigation label
+      default: main menu
+libraryOverrides:
+  css:
+    theme:
+      main_nav.css: {}
+  dependencies:
+    - core/drupalSettings

@@ -1,0 +1,12 @@
+@charset 'UTF-8';
+//
+// Admin
+//
+// Contextual links and admin menu tweaks for logged-in users.
+// Compiled to dist/css/admin.css by `npm run build`.
+//
+@import 'init';
+
+@import
+  'admin/contextual_links',
+  'admin/menu';

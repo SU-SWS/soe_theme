@@ -1,0 +1,13 @@
+# The layout ID keeps its soe_basic name so existing Layout Builder config
+# (event and event series displays) keeps working after switching themes.
+soe_basic_full_width_header:
+  label: "SOE Full Width Header"
+  category: "SOE Theme - Sections"
+  path: templates/sections
+  template: header-full-width
+  default_region: content
+  icon_map:
+    - [content]
+  regions:
+    main:
+      label: "Main"

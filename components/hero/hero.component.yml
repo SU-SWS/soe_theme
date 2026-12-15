@@ -1,0 +1,52 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Hero
+status: stable
+group: Paragraphs
+description: >
+  Large image or video with an overlaid card. Used for banner and page title
+  banner paragraphs through the pattern-hero.html.twig override of the
+  jumpstart_ui hero pattern.
+props:
+  type: object
+  properties:
+    modifier_class:
+      type: string
+      title: Modifier classes
+      description: su-hero--youtube switches the media slot from hero_image to hero_media.
+    card_headline_tag:
+      type: string
+      title: Headline tag
+      default: h2
+slots:
+  hero_link:
+    title: Link URL
+    description: Used by the CTA link and button.
+  hero_image:
+    title: Image
+    description: img or picture element.
+  hero_media:
+    title: Media
+    description: iframe or video (youtube variant).
+  hero_super_headline:
+    title: Super headline
+  hero_headline:
+    title: Headline
+  hero_body:
+    title: Body
+  hero_cta_label:
+    title: CTA link label
+  hero_button_label:
+    title: Button label
+    description: Ignored when a CTA label is set.
+  hero_cta_attributes:
+    title: CTA attributes
+    description: Attributes for the CTA link and button.
+  card_headline_attributes:
+    title: Headline attributes
+  hero_content:
+    title: Free-form content
+    description: Optional extra content area.
+libraryOverrides:
+  css:
+    theme:
+      hero.css: {}

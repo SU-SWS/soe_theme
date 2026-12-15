@@ -1,0 +1,46 @@
+{#
+/**
+ * @file
+ * Masthead (site header).
+ */
+#}
+{% if minimal %}
+  <header{{ attributes.addClass('su-masthead', 'su-masthead--right') }}>
+    <section>
+      {{ header }}
+    </section>
+  </header>
+{% else %}
+  <header{{ attributes.addClass('su-masthead', 'su-masthead--right').setAttribute('data-nosnippet', true) }}>
+    <a href="#main-content" class="visually-hidden focusable su-skipnav su-skipnav--content">
+      {{ 'Skip to main content'|t }}
+    </a>
+    <a href="#secondary-navigation" class="visually-hidden focusable su-skipnav su-skipnav--secondary">
+      {{ 'Skip to secondary navigation'|t }}
+    </a>
+
+    {%- if show_brand_bar is not same as(false) -%}
+      {{- include('soe_theme:brand_bar', { modifier_class: brand_bar_variant }, with_context = false) -}}
+    {%- endif -%}
+
+    {{- help -}}
+
+    <section class="su-masthead--inner" aria-label="{{ 'Page logo, menu and search'|t }}">
+      {% if header is not empty %}
+        <div class="region region-header">
+          {{ header }}
+        </div>
+      {% endif %}
+      {% if search is not empty %}
+        <div class="region region-search">
+          {{ search }}
+        </div>
+      {% endif %}
+      {% if menu is not empty %}
+        <div class="region region-menu">
+          {{ menu }}
+        </div>
+      {% endif %}
+    </section>
+  </header>
+{% endif %}

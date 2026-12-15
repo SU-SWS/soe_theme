@@ -1,0 +1,48 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Site search
+status: stable
+group: Global
+description: Site search form shown in the header (also cloned into the mobile menu by global.js).
+props:
+  type: object
+  properties:
+    action:
+      type: string
+      title: Form action
+    method:
+      type: string
+      title: Form method
+      enum: [get, post]
+      default: get
+    search_label:
+      type: string
+      title: Label
+      default: Search this site
+    placeholder:
+      type: string
+      title: Placeholder
+      default: Search this site
+    search_input_name:
+      type: string
+      title: Input name
+      description: Query parameter name, e.g. "keys" (core search) or "key" (search_api).
+      default: keys
+    search_input_id:
+      type: string
+      title: Input id
+      description: Defaults to the input name.
+    search_button_text:
+      type: string
+      title: Button text
+      default: Submit Search
+    modifier_class:
+      type: string
+      title: Modifier class
+slots:
+  additional_fields:
+    title: Additional fields
+    description: Extra (usually hidden) form fields.
+libraryOverrides:
+  css:
+    theme:
+      site_search.css: {}

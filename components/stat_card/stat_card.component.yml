@@ -1,0 +1,28 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Stat card
+status: stable
+group: Paragraphs
+description: >
+  Statistic card. Used for stat card paragraphs through the
+  pattern-stat-card.html.twig override of the jumpstart_ui stat_card pattern.
+  The SOE color options arrive as wrapper classes such as stat-bg-ffbd54,
+  stat-icon-d18100 and stat-stat-009e9b.
+slots:
+  card_image:
+    title: Image
+  card_icon:
+    title: Icon
+  card_super_headline:
+    title: Super headline
+  card_stat:
+    title: Stat
+  card_headline:
+    title: Headline
+  card_body:
+    title: Body
+  card_link:
+    title: Link
+libraryOverrides:
+  css:
+    theme:
+      stat_card.css: {}

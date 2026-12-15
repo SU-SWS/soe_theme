@@ -1,0 +1,41 @@
+/* stylelint-disable order/properties-alphabetical-order */
+/* stylelint-enable */
+* {
+  background-color: transparent;
+}
+
+.sidebar,
+#navigation,
+nav,
+#header-region,
+#footer,
+.breadcrumb,
+.tabs,
+.feed-icon,
+.links {
+  display: none;
+}
+
+.layout-container {
+  width: 100%;
+}
+
+#content,
+.title {
+  margin: 20px 0;
+  width: auto;
+}
+
+a:hover, a:active, a:link, a:visited {
+  color: #2e2d29;
+}
+
+#content a:link:after, #content a:visited:after {
+  content: " (" attr(href) ") ";
+  font-size: 0.8em;
+  font-weight: normal;
+}
+
+img.su-policy--print {
+  max-width: 10%;
+}

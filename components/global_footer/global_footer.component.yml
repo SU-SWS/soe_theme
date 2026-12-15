@@ -1,0 +1,16 @@
+'$schema': https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json
+name: Global footer
+status: stable
+group: Global
+description: Stanford University global footer with the standard university links.
+props:
+  type: object
+  properties:
+    modifier_class:
+      type: string
+      title: Modifier class
+      description: Variant class from the global_footer_variant theme setting, e.g. su-global-footer--dark.
+libraryOverrides:
+  css:
+    theme:
+      global_footer.css: {}

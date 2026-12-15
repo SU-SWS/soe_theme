@@ -1,0 +1,40 @@
+@charset 'UTF-8';
+//
+// Base
+//
+// Decanter core, elements and layout, the Decanter components that are not
+// single directory components, and base element styling.
+// Compiled to dist/css/base.css by `npm run build`.
+//
+@import 'init';
+
+@import 'decanter/core/src/scss/core/index';
+@import 'decanter/core/src/scss/elements/index';
+@import 'decanter/core/src/scss/layout/index';
+
+// Decanter components that are not single directory components in this theme.
+// Those that are (brand-bar, global-footer, hero, local-footer, lockup, logo,
+// masthead, secondary-nav, signup-form, site-search) are imported by the
+// component's own stylesheet in components/<name>/.
+//
+// Alert stays global: .su-alert markup also comes from modules
+// (stanford_notifications), config (simple blocks) and WYSIWYG content.
+@import
+  'decanter/core/src/scss/components/accordion/index',
+  'decanter/core/src/scss/components/alert/index',
+  'decanter/core/src/scss/components/button/index',
+  'decanter/core/src/scss/components/card/index',
+  'decanter/core/src/scss/components/cta/index',
+  'decanter/core/src/scss/components/date-stacked/index',
+  'decanter/core/src/scss/components/link/index',
+  'decanter/core/src/scss/components/main-nav/index',
+  'decanter/core/src/scss/components/media/index',
+  'decanter/core/src/scss/components/nav-toggle/index',
+  'decanter/core/src/scss/components/pull-content/index',
+  'decanter/core/src/scss/components/quote/index',
+  'decanter/core/src/scss/components/skiplinks/index';
+
+@import
+  'base/table',
+  'base/typography',
+  'base/breadcrumb';

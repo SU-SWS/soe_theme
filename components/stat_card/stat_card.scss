@@ -1,0 +1,12 @@
+@charset 'UTF-8';
+//
+// Stat card
+//
+// Statistic card (pattern_stat_card) with SOE color options.
+// Compiled to stat_card.css next to this file by `npm run build`.
+//
+@import '../../src/scss/init';
+
+// Theme overrides (formerly stanford_basic, then SOE).
+@import '../../src/scss/soe/overrides';
+@import 'stat-card.soe';

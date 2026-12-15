@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * Site search block (search_api "key" parameter).
+ *
+ * Overrides stanford_profile_helper's block--stanford-basic-search template.
+ * soe_theme_theme_suggestions_block_alter() points the soe_theme_search block
+ * here, as soe_basic did.
+ */
+#}
+{{ include('soe_theme:site_search', {
+  attributes: attributes|without('class', 'role'),
+  modifier_class: attributes.class|join(' '),
+  action: elements.content['#action'],
+  method: 'get',
+  search_label: 'Search this site'|t,
+  placeholder: 'Search this site'|t,
+  search_input_name: 'key',
+}, with_context = false) }}

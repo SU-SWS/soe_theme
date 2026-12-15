@@ -1,0 +1,11 @@
+@charset 'UTF-8';
+//
+// Global footer
+//
+// Stanford University global footer.
+// Compiled to global_footer.css next to this file by `npm run build`.
+//
+@import '../../src/scss/init';
+
+// Decanter base styles.
+@import 'decanter/core/src/scss/components/global-footer/index';

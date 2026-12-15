@@ -1,0 +1,143 @@
+/* stylelint-disable order/properties-alphabetical-order */
+/* stylelint-enable */
+.su-link--action {
+  color: #b1040e;
+}
+.su-link--action::after {
+  background-color: #b1040e;
+}
+
+a.su-link--external {
+  text-decoration: inherit;
+}
+
+.su-link:hover {
+  text-decoration: underline;
+}
+
+.stanford-image-cta [data-extlink]::after {
+  display: none;
+}
+
+.su-local-footer .mailto {
+  text-decoration: none;
+}
+.su-local-footer .mailto svg {
+  fill: #b1040e;
+}
+.su-local-footer .mailto:hover, .su-local-footer .mailto:focus {
+  text-decoration: underline;
+}
+.su-local-footer .mailto:hover svg, .su-local-footer .mailto:focus svg {
+  fill: #2e2d29;
+}
+
+/* font overrides for SOE */
+.soe-sans {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+
+.su-wysiwyg-text p.su-font-splash,
+.su-wysiwyg-text p.su-callout-text {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+}
+
+h1,
+.soe--type-5,
+.su-type-a {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 3.0517578125em;
+  font-weight: 900;
+}
+
+.soe--type-4,
+.su-type-b {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 2.44140625em;
+  font-weight: 900;
+}
+
+.soe--type-3,
+.su-type-c,
+h2 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.953125em;
+  font-weight: 900;
+}
+
+.soe--type-2,
+.su-type-d,
+h3 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.5625em;
+  font-weight: 900;
+}
+
+.soe--type-1,
+.su-type-e,
+h4 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.25em;
+}
+
+.soe--type-0,
+.su-type-f,
+h5 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1em;
+}
+
+.su-wysiwyg-text h2 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.953125em;
+  font-weight: 900;
+}
+.su-wysiwyg-text h3 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.5625em;
+  font-weight: 900;
+}
+.su-wysiwyg-text h4 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1.25em;
+}
+.su-wysiwyg-text h5 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+  font-size: 1em;
+}
+
+.su-drop-cap::first-letter {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+}
+
+h1 a,
+h2 a,
+h3 a,
+h4 a,
+h5 a,
+h6 a {
+  font-family: "Source Sans 3", Source Sans Pro, Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-weight: 900;
+}
