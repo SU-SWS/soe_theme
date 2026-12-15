@@ -1,0 +1,181 @@
+@charset 'UTF-8';
+//
+// Image banner variants.
+//
+// soe_theme_preprocess_ds_entity_view() puts .soe-banner and one variant class
+// on the banner's DS wrapper, chosen with the "Banner shape" behavior
+// (soe_theme.react_behaviors.yml). It also swaps in the matching responsive
+// image style (soe_banner_fixed / _tall / _whole).
+//
+// Every variant keeps the image at one aspect ratio on all breakpoints:
+//   - Below the overlay breakpoint, the image keeps its ratio and the card
+//     moves below it, on black.
+//   - From the overlay breakpoint up, the whole banner has the ratio and the
+//     card sits over the image. If the card is taller than the banner, the
+//     banner grows rather than clipping text, and the image crops to fill.
+//
+// Selectors start with the wrapper class, so they out-specify the Decanter,
+// jumpstart_ui and SOE hero rules (including theme.css, which loads later).
+//
+
+// name: (ratio, overlay breakpoint, last stacked breakpoint)
+$soe-banner-variants: (
+  'fixed': ('3 / 1', 'lg', 'md'),
+  'tall': ('16 / 9', 'md', 'sm'),
+  'whole': ('16 / 9', 'md', 'sm'),  // see the .soe-banner--whole block below
+);
+
+.soe-banner {
+  .su-hero {
+    min-height: 0;
+  }
+
+  .su-hero__media {
+    min-height: 0;
+    height: auto;
+
+    // jumpstart_ui wraps the picture in media/field divs.
+    > div,
+    > article,
+    .media,
+    .image,
+    .field-media-image {
+      height: 100%;
+    }
+
+    img,
+    picture {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 50%;
+    }
+  }
+}
+
+@each $name, $settings in $soe-banner-variants {
+  $ratio: nth($settings, 1);
+  $overlay-bp: nth($settings, 2);
+  $stacked-bp: nth($settings, 3);
+
+  .soe-banner--#{$name} {
+    // Stacked: image at its ratio, card below.
+    @include grid-media-max($stacked-bp) {
+      .su-hero {
+        display: block;
+        aspect-ratio: auto;
+      }
+
+      .su-hero__media {
+        position: relative;
+        aspect-ratio: unquote($ratio);
+      }
+
+      .su-hero .su-hero__card {
+        @include margin(0);
+        left: auto;
+        max-width: none;
+        width: auto;
+        padding: 2rem;
+        background: $soe-color-black;
+      }
+    }
+
+    // Overlay: the banner keeps the ratio, the card is centered over the image.
+    @include grid-media-min($overlay-bp) {
+      .su-hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        aspect-ratio: unquote($ratio);
+      }
+
+      .su-hero__media {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        aspect-ratio: auto;
+      }
+    }
+  }
+}
+
+// Whole: the entire image (scaled, never cropped) beside a solid panel that
+// holds the text. The banner keeps its ratio; the image takes the height of the
+// banner and up to $soe-banner-whole-image-max of its width, and the panel
+// takes the rest, with the text centered in it. Below md the image shows at
+// its own ratio with the panel under it.
+$soe-banner-whole-panel: $soe-color-black;
+$soe-banner-whole-image-max: 66%;
+
+.soe-banner--whole {
+  .su-hero {
+    background-color: $soe-banner-whole-panel;
+  }
+
+  @include grid-media-max('sm') {
+    .su-hero__media {
+      aspect-ratio: auto;
+      background-color: $soe-banner-whole-panel;
+    }
+
+    .su-hero__media img,
+    .su-hero__media picture {
+      height: auto;
+    }
+  }
+
+  @include grid-media-min('md') {
+    .su-hero {
+      flex-direction: row;
+      align-items: stretch;
+      justify-content: flex-start;
+    }
+
+    // --soe-banner-image-ratio (set by the theme from the image's dimensions)
+    // sizes the column to the image's width at the banner's height. Without
+    // it, or past the max width, the image is letterboxed in the panel color.
+    .su-hero__media {
+      position: relative;
+      flex: 0 0 auto;
+      width: auto;
+      max-width: $soe-banner-whole-image-max;
+      height: auto;
+      aspect-ratio: var(--soe-banner-image-ratio, auto);
+      background-color: $soe-banner-whole-panel;
+
+      img,
+      picture {
+        width: auto;
+        max-width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+    }
+
+    .su-hero .su-hero__card {
+      display: flex;
+      flex: 1 1 0;
+      flex-direction: column;
+      justify-content: center;
+      position: static;
+      @include margin(0);
+      max-width: none;
+      @include padding(3rem 4rem);
+      background: $soe-banner-whole-panel;
+    }
+  }
+}
+
+// Text on the left: panel first, image second.
+.soe-banner--whole-left {
+  @include grid-media-min('md') {
+    .su-hero .su-hero__card {
+      order: -1;
+    }
+  }
+}

@@ -12,3 +12,24 @@ page_title_variant_info:
       options:
         soe-gradient--solid-purple-green-banner: Purple Green Gradient
         soe-gradient--solid-purple-lagunita-banner: Purple Lagunita Gradient
+banner_variant_info:
+  id: banner_variant_info
+  label: 'Banner Paragraph Type'
+  bundles:
+    - paragraphs_type|stanford_banner
+  config:
+    banner_variant:
+      type: select
+      title: 'Banner shape'
+      description: >-
+        Keeps the banner the same shape on every screen size. Fixed is a wide
+        strip (3:1) and Tall is widescreen (16:9), both with the text over the
+        image. Whole shows the entire, uncropped image in a 16:9 banner, with
+        the text on a solid panel to its left or right. On small screens the
+        text moves below the image. The change shows after you save the page.
+      empty_option: Default
+      options:
+        soe-banner--fixed: 'Fixed (3:1)'
+        soe-banner--tall: 'Tall (16:9)'
+        soe-banner--whole-left: 'Whole image, text on the left (16:9)'
+        soe-banner--whole-right: 'Whole image, text on the right (16:9)'
